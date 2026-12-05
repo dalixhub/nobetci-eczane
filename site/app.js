@@ -34,9 +34,11 @@ const state = {
 };
 
 const map = L.map("map", { zoomControl: true }).setView(CITIES[0].center, 11);
+map.attributionControl.setPrefix(false);
+// OpenStreetMap atfı lisans (ODbL) gereği zorunlu; kaldırılamaz.
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
 }).addTo(map);
 const pinLayer = L.layerGroup().addTo(map);
 let userMarker = null;
