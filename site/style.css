@@ -53,20 +53,7 @@ a { color: var(--red); }
   background: var(--red); color: #fff; font-weight: 800; font-size: 20px;
 }
 
-.days {
-  display: flex; gap: 4px; margin-top: 12px;
-  padding: 3px; border-radius: 10px; background: var(--bg-alt);
-}
-.days button {
-  flex: 1; border: 0; border-radius: 8px; padding: 6px 8px;
-  background: transparent; color: var(--muted); font: inherit; font-size: 12.5px; cursor: pointer;
-}
-.days button[aria-selected="true"] {
-  background: var(--bg); color: var(--ink); font-weight: 600;
-  box-shadow: 0 1px 3px rgb(0 0 0 / .12);
-}
-
-.controls { display: flex; gap: 8px; margin-top: 10px; }
+.controls { display: flex; gap: 8px; margin-top: 12px; }
 .controls select, .controls button {
   font: inherit; padding: 8px 10px; border-radius: 8px;
   border: 1px solid var(--line); background: var(--bg); color: var(--ink);
@@ -75,8 +62,9 @@ a { color: var(--red); }
 .controls button { cursor: pointer; white-space: nowrap; }
 .controls button.active { border-color: var(--red); color: var(--red); }
 
-.status { margin: 8px 0 0; color: var(--muted); font-size: 12.5px; }
-.status.warn { color: #9a5b00; }
+.status { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+.status strong { color: var(--ink); font-weight: 600; }
+.status .warn, .status.warn { color: #9a5b00; }
 
 /* Liste */
 .list { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; min-height: 0; }
@@ -144,7 +132,7 @@ a { color: var(--red); }
   .panel-head { padding: 10px 16px 8px; }
   .brand-mark { width: 28px; height: 28px; font-size: 16px; }
   .brand h1 { font-size: 16px; }
-  .days, .controls { margin-top: 8px; }
+  .controls { margin-top: 8px; }
   .list { overflow: visible; flex: none; }
   .item { padding: 10px 16px; scroll-margin-top: 40vh; }
   .item-addr { font-size: 12.5px; }

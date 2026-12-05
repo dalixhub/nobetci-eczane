@@ -12,7 +12,6 @@ const CITY_KEY = "nobetci-eczane:city";
 
 const els = {
   city: document.getElementById("city"),
-  days: document.getElementById("days"),
   district: document.getElementById("district"),
   locate: document.getElementById("locate"),
   status: document.getElementById("status"),
@@ -26,7 +25,6 @@ const state = {
   cityChosen: false, // kullanıcı şehri kendisi seçtiyse konuma göre değiştirme
   data: null,
   day: null,
-  activeDay: null,
   district: "",
   user: null, // [lat, lng]
   geoError: null,
@@ -133,16 +131,6 @@ function currentPharmacies() {
 
 // ---------- çizim ----------
 
-function renderDays() {
-  const keys = Object.keys(state.data.days).sort();
-  els.days.innerHTML = keys
-    .map((k) => {
-      const label = formatDay(k) + (k === state.activeDay ? " · şimdi" : "");
-      return `<button type="button" role="tab" data-day="${k}" aria-selected="${k === state.day}">${esc(label)}</button>`;
-    })
-    .join("");
-}
-
 function renderDistricts() {
   const counts = {};
   for (const p of state.data.days[state.day] || []) counts[p.district] = (counts[p.district] || 0) + 1;
@@ -154,15 +142,13 @@ function renderDistricts() {
 }
 
 function renderStatus(rows) {
-  const next = shiftDate(state.day, 1);
-  const opts = { day: "numeric", month: "long" };
-  let text = state.data.nobet_degisim
-    ? `${formatDay(state.day, opts)} → ${formatDay(next, opts)} ${state.data.nobet_degisim} · ${rows.length} eczane`
-    : `${formatDay(state.day, opts)} · ${rows.length} eczane`;
-  if (state.day !== state.activeDay) text = `Şu an geçerli olmayan nöbet listesi gösteriliyor. ${text}`;
-  if (state.geoError) text += `. ${state.geoError}`;
-  els.status.textContent = text;
-  els.status.classList.toggle("warn", state.day !== state.activeDay || !!state.geoError);
+  const day = formatDay(state.day, { day: "numeric", month: "long", weekday: "long" });
+  const until = state.data.nobet_degisim
+    ? ` (${formatDay(shiftDate(state.day, 1), { day: "numeric", month: "long" })} ${state.data.nobet_degisim}'a kadar)`
+    : "";
+  els.status.innerHTML =
+    `<strong>${esc(day)}</strong>${esc(until)} · ${rows.length} nöbetçi eczane` +
+    (state.geoError ? `<br><span class="warn">${esc(state.geoError)}</span>` : "");
 }
 
 function render({ fit = false, animate = true } = {}) {
@@ -295,7 +281,7 @@ function loadCity(slug, { animate = true } = {}) {
     .then((data) => {
       if (state.city !== city.slug) return; // bu arada başka şehir seçildi
       state.data = data;
-      state.activeDay = state.day = pickActiveDay(Object.keys(data.days).sort());
+      state.day = pickActiveDay(Object.keys(data.days).sort());
       state.district = "";
       state.selected = null;
       els.source.href = data.source;
@@ -303,7 +289,6 @@ function loadCity(slug, { animate = true } = {}) {
       els.updated.textContent =
         "Güncelleme: " +
         new Date(data.updated_at).toLocaleString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
-      renderDays();
       renderDistricts();
       render({ fit: true, animate });
     })
@@ -321,16 +306,6 @@ els.city.addEventListener("change", () => {
     localStorage.setItem(CITY_KEY, els.city.value);
   } catch {}
   loadCity(els.city.value);
-});
-
-els.days.addEventListener("click", (e) => {
-  const btn = e.target.closest("button[data-day]");
-  if (!btn) return;
-  state.day = btn.dataset.day;
-  state.selected = null;
-  renderDays();
-  renderDistricts();
-  render({ fit: true });
 });
 
 els.district.addEventListener("change", () => {
