@@ -1,4 +1,5 @@
-// Her şehrin verisi data/<slug>.json'da. Nöbetin bittiği saat (nobet_degisim) JSON'dan gelir;
+// Her şehrin verisi data/<slug>.json'da. Nöbetin bittiği saat (nobet_degisim) JSON'dan gelir
+// (boşsa liste gece yarısı değişir);
 // o saatten önce dünün listesi geçerlidir.
 const CITIES = [
   { slug: "ankara", name: "Ankara", center: [39.93, 32.85] },
@@ -74,7 +75,7 @@ function shiftDate(iso, days) {
 
 function pickActiveDay(keys) {
   const now = istanbulNow();
-  const [h, m] = state.data.nobet_degisim.split(":").map(Number);
+  const [h = 0, m = 0] = (state.data.nobet_degisim || "").split(":").filter(Boolean).map(Number);
   const cutoff = h * 60 + m;
   const target = now.minutes < cutoff ? shiftDate(now.date, -1) : now.date;
   if (keys.includes(target)) return target;
@@ -153,7 +154,9 @@ function renderDistricts() {
 function renderStatus(rows) {
   const next = shiftDate(state.day, 1);
   const opts = { day: "numeric", month: "long" };
-  let text = `${formatDay(state.day, opts)} → ${formatDay(next, opts)} ${state.data.nobet_degisim} · ${rows.length} eczane`;
+  let text = state.data.nobet_degisim
+    ? `${formatDay(state.day, opts)} → ${formatDay(next, opts)} ${state.data.nobet_degisim} · ${rows.length} eczane`
+    : `${formatDay(state.day, opts)} · ${rows.length} eczane`;
   if (state.day !== state.activeDay) text = `Şu an geçerli olmayan nöbet listesi gösteriliyor. ${text}`;
   if (state.geoError) text += `. ${state.geoError}`;
   els.status.textContent = text;
