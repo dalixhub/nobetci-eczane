@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nöbetçi Eczane Haritası</title>
+  <meta name="description" content="Nöbetçi eczaneleri haritada ve konumunuza en yakın olana göre sıralı görün.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="panel">
+    <header class="panel-head">
+      <div class="brand">
+        <span class="brand-mark">E</span>
+        <h1>Nöbetçi Eczaneler</h1>
+        <select id="city" class="city" aria-label="Şehir"></select>
+      </div>
+
+      <div class="days" id="days" role="tablist" aria-label="Nöbet günü"></div>
+
+      <div class="controls">
+        <select id="district" aria-label="Bölge filtresi">
+          <option value="">Tüm bölgeler</option>
+        </select>
+        <button id="locate" type="button">Konumum</button>
+      </div>
+
+      <p class="status" id="status">Yükleniyor…</p>
+    </header>
+
+    <ol class="list" id="list"></ol>
+
+    <footer class="panel-foot">
+      Kaynak: <a id="source" href="#" target="_blank" rel="noopener"></a>
+      · <span id="updated"></span><br>
+      Gitmeden önce eczaneyi aramanız önerilir.
+    </footer>
+  </aside>
+
+  <main id="map" aria-label="Harita"></main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

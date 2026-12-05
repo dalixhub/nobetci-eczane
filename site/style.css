@@ -1,0 +1,141 @@
+:root {
+  --red: #c8102e;
+  --red-soft: #fdecee;
+  --ink: #1d1d1f;
+  --muted: #6b6b70;
+  --line: #e6e6ea;
+  --bg: #ffffff;
+  --bg-alt: #f6f6f8;
+  --panel-w: 380px;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; }
+
+body {
+  display: grid;
+  grid-template-columns: var(--panel-w) minmax(0, 1fr);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+a { color: var(--red); }
+
+#map { height: 100%; min-height: 0; }
+
+/* Panel */
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  border-right: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.panel-head {
+  padding: 16px 16px 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand h1 { font-size: 18px; margin: 0; }
+.brand h1 { flex: 1; }
+.brand .city {
+  font: inherit; font-weight: 600; padding: 6px 8px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer;
+}
+.brand-mark {
+  display: grid; place-items: center;
+  width: 36px; height: 36px; border-radius: 8px;
+  background: var(--red); color: #fff; font-weight: 800; font-size: 20px;
+}
+
+.days {
+  display: flex; gap: 4px; margin-top: 12px;
+  padding: 3px; border-radius: 10px; background: var(--bg-alt);
+}
+.days button {
+  flex: 1; border: 0; border-radius: 8px; padding: 6px 8px;
+  background: transparent; color: var(--muted); font: inherit; font-size: 12.5px; cursor: pointer;
+}
+.days button[aria-selected="true"] {
+  background: var(--bg); color: var(--ink); font-weight: 600;
+  box-shadow: 0 1px 3px rgb(0 0 0 / .12);
+}
+
+.controls { display: flex; gap: 8px; margin-top: 10px; }
+.controls select, .controls button {
+  font: inherit; padding: 8px 10px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+}
+.controls select { flex: 1; min-width: 0; }
+.controls button { cursor: pointer; white-space: nowrap; }
+.controls button.active { border-color: var(--red); color: var(--red); }
+
+.status { margin: 8px 0 0; color: var(--muted); font-size: 12.5px; }
+.status.warn { color: #9a5b00; }
+
+/* Liste */
+.list { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; min-height: 0; }
+
+.item {
+  padding: 12px 16px; border-bottom: 1px solid var(--line); cursor: pointer;
+}
+.item:hover, .item.selected { background: var(--bg-alt); }
+.item.near { background: var(--red-soft); }
+.item.near.selected, .item.near:hover { background: #fadadf; }
+
+.item-top { display: flex; align-items: baseline; gap: 8px; }
+.item-name { font-weight: 650; flex: 1; }
+.item-dist { font-weight: 650; color: var(--red); white-space: nowrap; }
+.item-district { color: var(--muted); font-size: 12.5px; }
+.item-addr { margin: 4px 0 0; font-size: 13px; }
+.item-note { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); font-style: italic; }
+
+.actions { display: flex; gap: 6px; margin-top: 8px; }
+.actions a {
+  flex: 1; min-width: 0; text-align: center; text-decoration: none; font-size: 13px; font-weight: 600;
+  padding: 6px 8px; border-radius: 7px; border: 1px solid var(--red);
+}
+.actions a.primary { background: var(--red); color: #fff; }
+
+.empty { padding: 24px 16px; color: var(--muted); text-align: center; }
+
+.panel-foot {
+  padding: 10px 16px; border-top: 1px solid var(--line);
+  font-size: 12px; color: var(--muted);
+}
+
+/* Harita işaretleri */
+.pin {
+  display: grid; place-items: center;
+  width: 28px; height: 28px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg);
+  background: var(--red); border: 2px solid #fff; box-shadow: 0 1px 4px rgb(0 0 0 / .35);
+}
+.pin span { transform: rotate(45deg); color: #fff; font-weight: 800; font-size: 13px; }
+.pin.near { background: #0a7d32; }
+
+.me {
+  width: 18px; height: 18px; border-radius: 50%;
+  background: #1a73e8; border: 3px solid #fff; box-shadow: 0 0 0 6px rgb(26 115 232 / .25);
+}
+
+.leaflet-popup-content { margin: 12px 14px; font: inherit; min-width: 220px; }
+.leaflet-popup-content .item-name { display: block; font-size: 15px; }
+.leaflet-popup-content .actions a.primary { color: #fff; }
+
+/* Mobil: harita üstte, liste altta */
+@media (max-width: 760px) {
+  body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 45vh 1fr;
+  }
+  #map { grid-row: 1; }
+  .panel { grid-row: 2; border-right: 0; border-top: 1px solid var(--line); }
+  .panel-head { padding: 12px 16px 8px; }
+  .brand-mark { width: 30px; height: 30px; font-size: 17px; }
+  .brand h1 { font-size: 16px; }
+}
