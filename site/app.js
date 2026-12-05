@@ -49,6 +49,7 @@ const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 const trCollator = new Intl.Collator("tr");
+const isMobile = matchMedia("(max-width: 760px)");
 
 // İstanbul saatine göre şimdiki tarih ve dakika. Test için ?saat=2026-12-04T03:00 verilebilir.
 function istanbulNow() {
@@ -110,7 +111,7 @@ function actionsHtml(p) {
   const dir = `https://www.google.com/maps/dir/?api=1&destination=${destination}`;
   return `<div class="actions">
     <a class="primary" href="${dir}" target="_blank" rel="noopener">Yol tarifi</a>
-    ${p.phone ? `<a href="tel:${esc(p.phone)}">Ara · ${esc(formatPhone(p.phone))}</a>` : ""}
+    ${p.phone ? `<a href="tel:${esc(p.phone)}">Ara<span class="phone-num"> · ${esc(formatPhone(p.phone))}</span></a>` : ""}
   </div>`;
 }
 
@@ -158,6 +159,7 @@ function render({ fit = false, animate = true } = {}) {
   renderStatus(rows);
 
   pinLayer.clearLayers();
+  const popupOptions = isMobile.matches ? { maxWidth: 230, autoPanPadding: [10, 10] } : { maxWidth: 300 };
   markers = rows.map((p) => {
     const icon = L.divIcon({
       className: "",
@@ -173,7 +175,8 @@ function render({ fit = false, animate = true } = {}) {
          ${approxHtml(p)}
          <p class="item-addr">${esc(p.address)}</p>
          ${p.note ? `<p class="item-note">${esc(p.note)}</p>` : ""}
-         ${actionsHtml(p)}`
+         ${actionsHtml(p)}`,
+        popupOptions
       )
       .on("click", () => select(p.id, { fromMap: true }));
     m.pharmacyId = p.id;

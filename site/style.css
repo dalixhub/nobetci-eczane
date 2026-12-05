@@ -123,6 +123,7 @@ a { color: var(--red); }
 
 .leaflet-popup-content { margin: 12px 14px; font: inherit; min-width: 220px; }
 .leaflet-popup-content .item-name { display: block; font-size: 15px; }
+.leaflet-popup-content .actions a { color: var(--red); white-space: nowrap; }
 .leaflet-popup-content .actions a.primary { color: #fff; }
 
 .leaflet-container .leaflet-control-attribution { font-size: 10px; opacity: .7; }
@@ -146,4 +147,15 @@ a { color: var(--red); }
   .actions { margin-top: 6px; }
   .actions a { padding: 7px 8px; }
   .panel-foot { padding-bottom: calc(10px + env(safe-area-inset-bottom)); }
+
+  /* Küçük haritada popup sade: ad, mesafe, iki buton. Ayrıntılar alttaki kartta. */
+  .leaflet-popup-content { margin: 8px 12px; min-width: 0; font-size: 13px; }
+  .leaflet-popup-content .item-name { font-size: 14px; padding-right: 12px; }
+  .leaflet-popup-content .item-district { font-size: 12px; }
+  .leaflet-popup-content .item-addr,
+  .leaflet-popup-content .item-note,
+  .leaflet-popup-content .item-approx,
+  .leaflet-popup-content .phone-num { display: none; }
+  .leaflet-popup-content .actions { margin-top: 6px; gap: 6px; }
+  .leaflet-popup-content .actions a { padding: 5px 12px; font-size: 12.5px; }
 }
