@@ -14,6 +14,7 @@ const els = {
   city: document.getElementById("city"),
   district: document.getElementById("district"),
   locate: document.getElementById("locate"),
+  locateLabel: document.getElementById("locate-label"),
   status: document.getElementById("status"),
   list: document.getElementById("list"),
   updated: document.getElementById("updated"),
@@ -227,18 +228,24 @@ function select(id, { fromMap = false } = {}) {
 
 // ---------- konum ----------
 
+function setLocateButton(label, { busy = false } = {}) {
+  els.locateLabel.textContent = label;
+  els.locate.disabled = busy;
+}
+
+// Konum izni yalnızca kullanıcı butona basınca istenir.
 function locate() {
   if (!("geolocation" in navigator)) {
-    state.geoError = "Tarayıcınız konum desteklemiyor";
+    state.geoError = "Tarayıcınız konum özelliğini desteklemiyor.";
     if (state.data) render();
     return;
   }
-  els.locate.textContent = "Konum alınıyor…";
+  setLocateButton("Konum alınıyor…", { busy: true });
   navigator.geolocation.getCurrentPosition(
     (pos) => {
       state.user = [pos.coords.latitude, pos.coords.longitude];
       state.geoError = null;
-      els.locate.textContent = "Konumum";
+      setLocateButton("Konumumu güncelle");
       els.locate.classList.add("active");
       if (userMarker) userMarker.setLatLng(state.user);
       else
@@ -251,9 +258,12 @@ function locate() {
       if (!state.cityChosen && nearest !== state.city) loadCity(nearest);
       else render({ fit: true });
     },
-    () => {
-      els.locate.textContent = "Konumum";
-      state.geoError = "Konum alınamadı; mesafe için konum izni verin";
+    (err) => {
+      setLocateButton(state.user ? "Konumumu güncelle" : "En yakın eczaneleri göster");
+      state.geoError =
+        err.code === err.PERMISSION_DENIED
+          ? "Konum izni verilmedi. Tarayıcı ayarlarından bu siteye konum izni verip tekrar deneyin."
+          : "Konum alınamadı, lütfen tekrar deneyin.";
       render();
     },
     { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
@@ -336,4 +346,12 @@ if (!CITIES.some((c) => c.slug === initialCity)) {
 }
 state.cityChosen = CITIES.some((c) => c.slug === initialCity);
 
-loadCity(state.cityChosen ? initialCity : CITIES[0].slug, { animate: false }).then(locate);
+// Kullanıcı daha önce izin verdiyse sormadan konumu kullan.
+function locateIfAlreadyAllowed() {
+  navigator.permissions
+    ?.query({ name: "geolocation" })
+    .then((status) => status.state === "granted" && locate())
+    .catch(() => {});
+}
+
+loadCity(state.cityChosen ? initialCity : CITIES[0].slug, { animate: false }).then(locateIfAlreadyAllowed);

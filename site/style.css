@@ -53,14 +53,21 @@ a { color: var(--red); }
   background: var(--red); color: #fff; font-weight: 800; font-size: 20px;
 }
 
-.controls { display: flex; gap: 8px; margin-top: 12px; }
-.controls select, .controls button {
-  font: inherit; padding: 8px 10px; border-radius: 8px;
+.locate {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; margin-top: 12px; padding: 10px 12px; border-radius: 8px;
+  border: 1px solid var(--red); background: var(--red); color: #fff;
+  font: inherit; font-weight: 600; cursor: pointer;
+}
+.locate:disabled { opacity: .7; cursor: progress; }
+/* Konum alındıktan sonra daha sakin görünür */
+.locate.active { background: var(--bg); color: var(--red); }
+
+.controls { display: flex; gap: 8px; margin-top: 8px; }
+.controls select {
+  flex: 1; min-width: 0; font: inherit; padding: 8px 10px; border-radius: 8px;
   border: 1px solid var(--line); background: var(--bg); color: var(--ink);
 }
-.controls select { flex: 1; min-width: 0; }
-.controls button { cursor: pointer; white-space: nowrap; }
-.controls button.active { border-color: var(--red); color: var(--red); }
 
 .status { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
 .status strong { color: var(--ink); font-weight: 600; }
@@ -132,7 +139,7 @@ a { color: var(--red); }
   .panel-head { padding: 10px 16px 8px; }
   .brand-mark { width: 28px; height: 28px; font-size: 16px; }
   .brand h1 { font-size: 16px; }
-  .controls { margin-top: 8px; }
+  .locate { margin-top: 10px; }
   .list { overflow: visible; flex: none; }
   .item { padding: 10px 16px; scroll-margin-top: 40vh; }
   .item-addr { font-size: 12.5px; }
