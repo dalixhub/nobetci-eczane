@@ -13,7 +13,7 @@ from common import get_json, now, pharmacy, write_city
 
 SOURCE_URL = "https://www.aeo.org.tr/getPharmacies/{date}"
 SOURCE_PAGE = "https://www.aeo.org.tr/nobetci-eczaneler"
-NOBET_DEGISIM = "08:30"  # kaynakta yazmıyor; varsayım
+NOBET_DEGISIM = ""  # kaynakta yazmıyor; varsayım
 
 BOX_RE = re.compile(r'<div class="inline-box"(.*?)(?=<div class="inline-box"|\Z)', re.S)
 ATTR_RE = re.compile(r'data-(name|district)="([^"]*)"')
