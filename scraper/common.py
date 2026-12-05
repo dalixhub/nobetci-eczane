@@ -37,17 +37,23 @@ def title_tr(text):
     return re.sub(r"(^|[\s-])(\w)", lambda m: m.group(1) + m.group(2).replace("i", "İ").upper(), text)
 
 
+def normalize_phone(phone):
+    """'00312 557 37 98', '+90 312 557 37 98', '3125573798' → '03125573798'."""
+    digits = re.sub(r"\D", "", phone or "")
+    national = digits.lstrip("0")
+    if len(national) == 12 and national.startswith("90"):
+        national = national[2:]
+    return "0" + national if len(national) == 10 else digits
+
+
 def pharmacy(name, district, address, note, phone, lat, lng, approx=False):
     """approx=True: kaynakta gerçek konum yok, lat/lng ilçe merkezi gibi yaklaşık bir nokta."""
-    phone = re.sub(r"\D", "", phone or "")
-    if len(phone) == 10 and not phone.startswith("0"):
-        phone = "0" + phone
     return {
         "name": name.strip(),
         "district": district.strip(),
         "address": address.strip(),
         "note": note.strip(),
-        "phone": phone,
+        "phone": normalize_phone(phone),
         "lat": lat,
         "lng": lng,
         "approx": approx,
@@ -71,11 +77,6 @@ def write_city(slug, city, source, source_name, nobet_degisim, days):
     merged = {**old.get("days", {}), **days}
     merged = {d: merged[d] for d in sorted(merged)[-KEEP_DAYS:]}
 
-    # Sadece içerik değiştiyse yaz; böylece gereksiz commit oluşmaz.
-    if old.get("days") == merged and old.get("nobet_degisim") == nobet_degisim:
-        print(f"{city}: değişiklik yok")
-        return
-
     data = {
         "city": city,
         "source": source,
@@ -84,6 +85,11 @@ def write_city(slug, city, source, source_name, nobet_degisim, days):
         "updated_at": now().isoformat(timespec="seconds"),
         "days": merged,
     }
+    # Sadece içerik değiştiyse yaz; böylece gereksiz commit oluşmaz.
+    if {**old, "updated_at": None} == {**data, "updated_at": None}:
+        print(f"{city}: değişiklik yok")
+        return
+
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{city}: yazıldı → {out}")

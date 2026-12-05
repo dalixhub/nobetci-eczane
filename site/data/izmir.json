@@ -1,9 +1,9 @@
 {
  "city": "İzmir",
- "source": "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler",
+ "source": "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler-ve-eczane-listesi",
  "source_name": "İzmir Büyükşehir Belediyesi Açık Veri",
- "nobet_degisim": "08:00",
- "updated_at": "2026-12-05T11:41:25+03:00",
+ "nobet_degisim": "",
+ "updated_at": "2026-12-05T14:06:38+03:00",
  "days": {
   "2026-12-05": [
    {

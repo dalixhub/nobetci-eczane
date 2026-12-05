@@ -10,15 +10,14 @@ import sys
 from common import get_json, pharmacy, title_tr, write_city
 
 API_URL = "https://openapi.izmir.bel.tr/api/ibb/nobetcieczaneler"
-SOURCE_PAGE = "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler"
+SOURCE_PAGE = "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler-ve-eczane-listesi"
 
 
 def run():
     rows = get_json(API_URL)
-    days, change_times = {}, set()
+    days = {}
     for r in rows:
-        date, _, time = r["Tarih"].partition("T")
-        change_times.add(time[:5])
+        date = r["Tarih"].partition("T")[0]
         lat, lng = r.get("LokasyonX"), r.get("LokasyonY")  # API'de X enlem, Y boylam
         days.setdefault(date, []).append(pharmacy(
             name=r["Adi"],
@@ -31,8 +30,7 @@ def run():
         ))
     if not days:
         raise RuntimeError("İzmir: liste boş geldi, mevcut veri korunuyor")
-    nobet_degisim = change_times.pop() if len(change_times) == 1 else "08:00"
-    write_city("izmir", "İzmir", SOURCE_PAGE, "İzmir Büyükşehir Belediyesi Açık Veri", nobet_degisim, days)
+    write_city("izmir", "İzmir", SOURCE_PAGE, "İzmir Büyükşehir Belediyesi Açık Veri", "", days)
 
 
 if __name__ == "__main__":

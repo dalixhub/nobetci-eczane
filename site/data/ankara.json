@@ -3,7 +3,7 @@
  "source": "https://www.aeo.org.tr/nobetci-eczaneler",
  "source_name": "Ankara Eczacı Odası",
  "nobet_degisim": "",
- "updated_at": "2026-12-05T11:42:58+03:00",
+ "updated_at": "2026-12-05T14:06:37+03:00",
  "days": {
   "2026-12-04": [
    {
@@ -501,7 +501,7 @@
     "district": "Güdül",
     "address": "Yukarı Mah. Gençlik Cad. No:8/A Güdül/ANKARA",
     "note": "ÖZEL NÖBET BÖLGESİDİR.GECE 22.00YE KADAR AÇIKTIR. LÜTFEN TELEFON EDİNİZ!",
-    "phone": "003127281533",
+    "phone": "03127281533",
     "lat": 40.210246709895,
     "lng": 32.244513162566,
     "approx": false
@@ -953,7 +953,7 @@
     "district": "Altındağ",
     "address": "Karapürçek Mah. Şehit Serdar Koçak Cad. 44/E",
     "note": "Şehit Savaş Bıyıklı Sağlık Ocağı Karşısı",
-    "phone": "003125573798",
+    "phone": "03125573798",
     "lat": 39.966146978549,
     "lng": 32.980925506746,
     "approx": false
@@ -1053,7 +1053,7 @@
     "district": "Akyurt",
     "address": "Atatürk Mah. Kızık Cad.No:79/A Akyurt/ ANKARA",
     "note": "Akyurt 4 No'lu ASM Karşsı",
-    "phone": "005058760645",
+    "phone": "05058760645",
     "lat": 40.127899156657,
     "lng": 33.096045253143,
     "approx": false

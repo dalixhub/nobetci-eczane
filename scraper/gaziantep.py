@@ -20,7 +20,7 @@ from common import get_text, now, pharmacy, title_tr, write_city
 
 SOURCE_URL = "https://www.gaziantepeo.org.tr/nobetci-eczaneler/filtrele?tarih={date}&bolge=all"
 SOURCE_PAGE = "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-NOBET_DEGISIM = "08:30"  # kaynakta yazmıyor; varsayım
+NOBET_DEGISIM = ""
 PLACEHOLDER = (37.06675232813354, 37.38321304321289)
 
 # Yaklaşık konum için ilçe merkezleri (Gaziantep ve Kilis)
