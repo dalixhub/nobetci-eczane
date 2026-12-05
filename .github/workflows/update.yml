@@ -43,6 +43,11 @@ jobs:
             git push
           fi
 
+      # Cloudflare/tarayıcı önbelleği eski JS/CSS'i tutmasın diye her yayında sürüm etiketi değişir.
+      - name: Önbellek sürüm etiketi
+        if: ${{ !cancelled() }}
+        run: sed -i "s/?v=dev/?v=${GITHUB_SHA::7}/g" site/index.html
+
       - uses: actions/configure-pages@v5
         if: ${{ !cancelled() }}
 
