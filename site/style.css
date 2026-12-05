@@ -94,6 +94,7 @@ a { color: var(--red); }
 .item-district { color: var(--muted); font-size: 12.5px; }
 .item-addr { margin: 4px 0 0; font-size: 13px; }
 .item-note { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); font-style: italic; }
+.item-approx { margin: 4px 0 0; font-size: 12px; color: #9a5b00; }
 
 .actions { display: flex; gap: 6px; margin-top: 8px; }
 .actions a {
@@ -117,6 +118,7 @@ a { color: var(--red); }
 }
 .pin span { transform: rotate(45deg); color: #fff; font-weight: 800; font-size: 13px; }
 .pin.near { background: #0a7d32; }
+.pin.approx { opacity: .75; border-style: dashed; }
 
 .me {
   width: 18px; height: 18px; border-radius: 50%;

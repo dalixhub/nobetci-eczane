@@ -4,9 +4,10 @@ import sys
 import traceback
 
 import ankara
+import gaziantep
 import izmir
 
-CITIES = [ankara, izmir]
+CITIES = [ankara, izmir, gaziantep]
 
 failed = []
 for city in CITIES:

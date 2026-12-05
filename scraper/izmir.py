@@ -5,21 +5,12 @@ Kaynak: İzmir Büyükşehir Belediyesi açık veri API'si (herkese açık, CORS
 API yalnızca güncel nöbeti verir; dünün listesi önceki çalıştırmalardan korunur.
 """
 
-import re
 import sys
 
-from common import get_json, pharmacy, write_city
+from common import get_json, pharmacy, title_tr, write_city
 
 API_URL = "https://openapi.izmir.bel.tr/api/ibb/nobetcieczaneler"
 SOURCE_PAGE = "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler"
-TR_UPPER_TO_LOWER = str.maketrans("Iİ", "ıi")
-
-
-def title_tr(text):
-    """'BORNOVA 1' → 'Bornova', 'EŞREFPAŞA ' → 'Eşrefpaşa'."""
-    text = re.sub(r"\s+\d+\s*$", "", text.strip())
-    text = re.sub(r"\s+", " ", text.translate(TR_UPPER_TO_LOWER).lower())
-    return re.sub(r"(^|[\s-])(\w)", lambda m: m.group(1) + m.group(2).replace("i", "İ").upper(), text)
 
 
 def run():

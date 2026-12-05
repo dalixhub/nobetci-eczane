@@ -3,7 +3,7 @@
  "source": "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler",
  "source_name": "İzmir Büyükşehir Belediyesi Açık Veri",
  "nobet_degisim": "08:00",
- "updated_at": "2026-12-05T11:21:47+03:00",
+ "updated_at": "2026-12-05T11:41:25+03:00",
  "days": {
   "2026-12-05": [
    {
@@ -13,7 +13,8 @@
     "note": "24:00DEN SONRA- ÇAMDİBİ",
     "phone": "02324334569",
     "lat": 38.42579,
-    "lng": 27.196936
+    "lng": 27.196936,
+    "approx": false
    },
    {
     "name": "CANDAN ECZANESİ",
@@ -22,7 +23,8 @@
     "note": "",
     "phone": "02329990681",
     "lat": 38.39539,
-    "lng": 27.061841
+    "lng": 27.061841,
+    "approx": false
    },
    {
     "name": "CANER ECZANESİ",
@@ -31,7 +33,8 @@
     "note": "",
     "phone": "02322448595",
     "lat": 38.398472,
-    "lng": 27.105799
+    "lng": 27.105799,
+    "approx": false
    },
    {
     "name": "KARADAĞ ECZANESİ",
@@ -40,7 +43,8 @@
     "note": "",
     "phone": "02323419490",
     "lat": 38.470134,
-    "lng": 27.180329
+    "lng": 27.180329,
+    "approx": false
    },
    {
     "name": "MELEK ECZANESİ",
@@ -49,7 +53,8 @@
     "note": "",
     "phone": "02323882383",
     "lat": 38.464759,
-    "lng": 27.222545
+    "lng": 27.222545,
+    "approx": false
    },
    {
     "name": "CEREN ECZANESİ",
@@ -58,7 +63,8 @@
     "note": "",
     "phone": "02323397007",
     "lat": 38.461806,
-    "lng": 27.207664
+    "lng": 27.207664,
+    "approx": false
    },
    {
     "name": "PARK ECZANESİ",
@@ -67,7 +73,8 @@
     "note": "",
     "phone": "02323488585",
     "lat": 38.457848,
-    "lng": 27.191309
+    "lng": 27.191309,
+    "approx": false
    },
    {
     "name": "BÜYÜK İZMİR ECZANESİ",
@@ -76,7 +83,8 @@
     "note": "",
     "phone": "02322627757",
     "lat": 38.398076,
-    "lng": 27.123029
+    "lng": 27.123029,
+    "approx": false
    },
    {
     "name": "MAT ECZANESİ",
@@ -85,7 +93,8 @@
     "note": "",
     "phone": "02324200131",
     "lat": 38.386037,
-    "lng": 27.170965
+    "lng": 27.170965,
+    "approx": false
    },
    {
     "name": "KURTULUŞ ECZANESİ",
@@ -94,7 +103,8 @@
     "note": "",
     "phone": "02324651262",
     "lat": 38.439592,
-    "lng": 27.180538
+    "lng": 27.180538,
+    "approx": false
    },
    {
     "name": "ÇİĞLİ EGE ECZANESİ",
@@ -103,7 +113,8 @@
     "note": "",
     "phone": "02329998199",
     "lat": 38.486529,
-    "lng": 27.062996
+    "lng": 27.062996,
+    "approx": false
    },
    {
     "name": "BEGÜM  ECZANESİ",
@@ -112,7 +123,8 @@
     "note": "",
     "phone": "02328392233",
     "lat": 38.522667,
-    "lng": 27.043334
+    "lng": 27.043334,
+    "approx": false
    },
    {
     "name": "ÇİĞLİ DEVA ECZANESİ",
@@ -121,7 +133,8 @@
     "note": "",
     "phone": "02327805992",
     "lat": 38.49763,
-    "lng": 27.04896
+    "lng": 27.04896,
+    "approx": false
    },
    {
     "name": "GÖZDE ECZANESİ",
@@ -130,7 +143,8 @@
     "note": "",
     "phone": "02327120440",
     "lat": 38.326756,
-    "lng": 26.310576
+    "lng": 26.310576,
+    "approx": false
    },
    {
     "name": "CANAN ECZANESİ",
@@ -139,7 +153,8 @@
     "note": "",
     "phone": "02327231481",
     "lat": 38.304801,
-    "lng": 26.364605
+    "lng": 26.364605,
+    "approx": false
    },
    {
     "name": "ZAFERTEPE ECZANESİ",
@@ -148,7 +163,8 @@
     "note": "",
     "phone": "02322615959",
     "lat": 38.400844,
-    "lng": 27.128719
+    "lng": 27.128719,
+    "approx": false
    },
    {
     "name": "VİTAL ECZANESİ",
@@ -157,7 +173,8 @@
     "note": "",
     "phone": "02322522250",
     "lat": 38.321278,
-    "lng": 27.125136
+    "lng": 27.125136,
+    "approx": false
    },
    {
     "name": "BODUR ECZANESİ",
@@ -166,7 +183,8 @@
     "note": "01:00'DEN SONRA- ŞİRİNYER",
     "phone": "02322766090",
     "lat": 38.376666,
-    "lng": 27.148573
+    "lng": 27.148573,
+    "approx": false
    },
    {
     "name": "ESİN ECZANESİ",
@@ -175,7 +193,8 @@
     "note": "24:00DEN SONRA- YENİŞEHİR",
     "phone": "02324560057",
     "lat": 38.412471,
-    "lng": 27.181501
+    "lng": 27.181501,
+    "approx": false
    },
    {
     "name": "KIZIL  ECZANESİ",
@@ -184,7 +203,8 @@
     "note": "24:00DEN SONRA - KARŞIYAKA 4",
     "phone": "02323670001",
     "lat": 38.479602,
-    "lng": 27.130067
+    "lng": 27.130067,
+    "approx": false
    },
    {
     "name": "ÖZ ÖZKAN ECZANESİ",
@@ -193,7 +213,8 @@
     "note": "",
     "phone": "02322345262",
     "lat": 38.358973,
-    "lng": 26.887027
+    "lng": 26.887027,
+    "approx": false
    },
    {
     "name": "SEYDA ECZANESİ",
@@ -202,7 +223,8 @@
     "note": "",
     "phone": "02322534657",
     "lat": 38.379386,
-    "lng": 27.125466
+    "lng": 27.125466,
+    "approx": false
    },
    {
     "name": "BARUT ECZANESİ",
@@ -211,7 +233,8 @@
     "note": "",
     "phone": "02322395592",
     "lat": 38.394667,
-    "lng": 26.991185
+    "lng": 26.991185,
+    "approx": false
    },
    {
     "name": "YILMAZ ECZANESİ",
@@ -220,7 +243,8 @@
     "note": "24:00DEN SONRA- ÇAMDİBİ",
     "phone": "02324790022",
     "lat": 38.427995,
-    "lng": 27.266125
+    "lng": 27.266125,
+    "approx": false
    },
    {
     "name": "YENI ELÇIN ECZANESİ",
@@ -229,7 +253,8 @@
     "note": "",
     "phone": "02322508510",
     "lat": 38.402985,
-    "lng": 27.120587
+    "lng": 27.120587,
+    "approx": false
    },
    {
     "name": "HALK ECZANESİ",
@@ -238,7 +263,8 @@
     "note": "",
     "phone": "02324849144",
     "lat": 38.42203,
-    "lng": 27.148829
+    "lng": 27.148829,
+    "approx": false
    },
    {
     "name": "YASEMIN ECZANESİ",
@@ -247,7 +273,8 @@
     "note": "24:00DEN SONRA- BASIN SİTESİ",
     "phone": "02322315906",
     "lat": 38.396904,
-    "lng": 27.110435
+    "lng": 27.110435,
+    "approx": false
    },
    {
     "name": "YIKIKKEMER ECZANESİ",
@@ -256,7 +283,8 @@
     "note": "24:00DEN SONRA- BUCA 1",
     "phone": "02324488820",
     "lat": 38.402809,
-    "lng": 27.163782
+    "lng": 27.163782,
+    "approx": false
    },
    {
     "name": "PAMİR ECZANESİ",
@@ -265,7 +293,8 @@
     "note": "",
     "phone": "02324530973",
     "lat": 38.375412,
-    "lng": 27.181106
+    "lng": 27.181106,
+    "approx": false
    },
    {
     "name": "BALKAN ECZANESİ",
@@ -274,7 +303,8 @@
     "note": "24:00DEN SONRA- GAZİEMİR",
     "phone": "02328851923",
     "lat": 38.302099,
-    "lng": 27.173426
+    "lng": 27.173426,
+    "approx": false
    },
    {
     "name": "BUCA IRMAK ECZANESİ",
@@ -283,7 +313,8 @@
     "note": "",
     "phone": "02324381437",
     "lat": 38.394892,
-    "lng": 27.147685
+    "lng": 27.147685,
+    "approx": false
    },
    {
     "name": "BİLGİN ECZANESİ",
@@ -292,7 +323,8 @@
     "note": "",
     "phone": "02326161312",
     "lat": 38.800369,
-    "lng": 26.974818
+    "lng": 26.974818,
+    "approx": false
    },
    {
     "name": "YEŞİLKENT ECZANESİ",
@@ -301,7 +333,8 @@
     "note": "",
     "phone": "02328540097",
     "lat": 38.24409,
-    "lng": 27.276284
+    "lng": 27.276284,
+    "approx": false
    },
    {
     "name": "BAYINDIR PINAR ECZANESİ",
@@ -310,7 +343,8 @@
     "note": "",
     "phone": "02325814404",
     "lat": 38.22133,
-    "lng": 27.649414
+    "lng": 27.649414,
+    "approx": false
    },
    {
     "name": "ALPER ECZANESİ",
@@ -319,7 +353,8 @@
     "note": "",
     "phone": "02326320001",
     "lat": 39.110277,
-    "lng": 27.172429
+    "lng": 27.172429,
+    "approx": false
    },
    {
     "name": "İNCİR ECZANESİ",
@@ -328,7 +363,8 @@
     "note": "01:00DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
     "phone": "02325929810",
     "lat": 38.085121,
-    "lng": 28.20933
+    "lng": 28.20933,
+    "approx": false
    },
    {
     "name": "DORUK ECZANESİ",
@@ -337,7 +373,8 @@
     "note": "",
     "phone": "02327823323",
     "lat": 38.256025,
-    "lng": 27.131396
+    "lng": 27.131396,
+    "approx": false
    },
    {
     "name": "DİKİLİ YAMAN ECZANESİ",
@@ -346,7 +383,8 @@
     "note": "",
     "phone": "02326717881",
     "lat": 39.071753,
-    "lng": 26.888731
+    "lng": 26.888731,
+    "approx": false
    },
    {
     "name": "YENİBAĞARASI ECZANESİ",
@@ -355,7 +393,8 @@
     "note": "",
     "phone": "02320133674",
     "lat": 38.662362,
-    "lng": 26.843432
+    "lng": 26.843432,
+    "approx": false
    },
    {
     "name": "YENİCE ECZANESİ",
@@ -364,7 +403,8 @@
     "note": "24:00 DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
     "phone": "02328147146",
     "lat": 38.746184,
-    "lng": 26.830172
+    "lng": 26.830172,
+    "approx": false
    },
    {
     "name": "YENI KARABURUN ECZANESİ",
@@ -373,7 +413,8 @@
     "note": "19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
     "phone": "02327312403",
     "lat": 38.636037,
-    "lng": 26.510373
+    "lng": 26.510373,
+    "approx": false
    },
    {
     "name": "BARAN ECZANESİ",
@@ -382,7 +423,8 @@
     "note": "19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
     "phone": "02323476742",
     "lat": 38.518282,
-    "lng": 26.625497
+    "lng": 26.625497,
+    "approx": false
    },
    {
     "name": "KEMALPASA TUNA ECZANESİ",
@@ -391,7 +433,8 @@
     "note": "",
     "phone": "02328782788",
     "lat": 38.424729,
-    "lng": 27.427661
+    "lng": 27.427661,
+    "approx": false
    },
    {
     "name": "YAZGAN ECZANESİ",
@@ -400,7 +443,8 @@
     "note": "",
     "phone": "02326880607",
     "lat": 39.091322,
-    "lng": 27.349776
+    "lng": 27.349776,
+    "approx": false
    },
    {
     "name": "SIFA ECZANESİ",
@@ -409,7 +453,8 @@
     "note": "",
     "phone": "02325723086",
     "lat": 38.231106,
-    "lng": 28.205247
+    "lng": 28.205247,
+    "approx": false
    },
    {
     "name": "ACUN ECZANESİ",
@@ -418,7 +463,8 @@
     "note": "",
     "phone": "02328328333",
     "lat": 38.606976,
-    "lng": 27.087311
+    "lng": 27.087311,
+    "approx": false
    },
    {
     "name": "SARIKAYA ECZANESİ",
@@ -427,7 +473,8 @@
     "note": "",
     "phone": "02325454479",
     "lat": 38.231716,
-    "lng": 27.975897
+    "lng": 27.975897,
+    "approx": false
    },
    {
     "name": "AKICI ECZANESİ",
@@ -436,7 +483,8 @@
     "note": "",
     "phone": "02322024468",
     "lat": 38.21027,
-    "lng": 26.830533
+    "lng": 26.830533,
+    "approx": false
    },
    {
     "name": "METİN ERKAN ECZANESİ",
@@ -445,7 +493,8 @@
     "note": "",
     "phone": "02328920242",
     "lat": 37.943369,
-    "lng": 27.371279
+    "lng": 27.371279,
+    "approx": false
    },
    {
     "name": "ÇALLI YAŞAM ECZANESİ",
@@ -454,7 +503,8 @@
     "note": "",
     "phone": "02325124243",
     "lat": 38.098295,
-    "lng": 27.71956
+    "lng": 27.71956,
+    "approx": false
    },
    {
     "name": "GÜLERYÜZ ECZANESİ",
@@ -463,7 +513,8 @@
     "note": "",
     "phone": "02328561484",
     "lat": 38.149881,
-    "lng": 27.353815
+    "lng": 27.353815,
+    "approx": false
    },
    {
     "name": "SEMRA ECZANESİ",
@@ -472,7 +523,8 @@
     "note": "",
     "phone": "02321713173",
     "lat": 38.162681,
-    "lng": 27.356665
+    "lng": 27.356665,
+    "approx": false
    },
    {
     "name": "YAZAL ECZANESİ",
@@ -481,7 +533,8 @@
     "note": "21:00 DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
     "phone": "02326287143",
     "lat": 38.889168,
-    "lng": 27.065746
+    "lng": 27.065746,
+    "approx": false
    },
    {
     "name": "KARŞIYAKA İPEK ECZANESİ",
@@ -490,7 +543,8 @@
     "note": "",
     "phone": "02323662051",
     "lat": 38.461512,
-    "lng": 27.114425
+    "lng": 27.114425,
+    "approx": false
    },
    {
     "name": "PALMIYE ECZANESİ",
@@ -499,7 +553,8 @@
     "note": "",
     "phone": "02323366586",
     "lat": 38.471455,
-    "lng": 27.092703
+    "lng": 27.092703,
+    "approx": false
    },
    {
     "name": "ARDA ECZANESİ",
@@ -508,7 +563,8 @@
     "note": "",
     "phone": "02326737435",
     "lat": 38.482711,
-    "lng": 27.110723
+    "lng": 27.110723,
+    "approx": false
    },
    {
     "name": "AK ECZANESİ",
@@ -517,7 +573,8 @@
     "note": "",
     "phone": "02323683534",
     "lat": 38.457523,
-    "lng": 27.1155
+    "lng": 27.1155,
+    "approx": false
    },
    {
     "name": "ALSANCAK PARK ECZANESİ",
@@ -526,7 +583,8 @@
     "note": "",
     "phone": "02324219197",
     "lat": 38.431438,
-    "lng": 27.140159
+    "lng": 27.140159,
+    "approx": false
    },
    {
     "name": "TAÇ ECZANESİ",
@@ -535,7 +593,8 @@
     "note": "",
     "phone": "02322859985",
     "lat": 38.394773,
-    "lng": 27.074701
+    "lng": 27.074701,
+    "approx": false
    },
    {
     "name": "PAKALIN ECZANESİ",
@@ -544,7 +603,8 @@
     "note": "",
     "phone": "02322445777",
     "lat": 38.401329,
-    "lng": 27.093653
+    "lng": 27.093653,
+    "approx": false
    },
    {
     "name": "OKYANUS ECZANESİ",
@@ -553,7 +613,8 @@
     "note": "",
     "phone": "02326732026",
     "lat": 38.93613,
-    "lng": 26.934701
+    "lng": 26.934701,
+    "approx": false
    },
    {
     "name": "DEMİRKOL ECZANESİ",
@@ -562,7 +623,8 @@
     "note": "",
     "phone": "02323887962",
     "lat": 38.477957,
-    "lng": 27.206349
+    "lng": 27.206349,
+    "approx": false
    },
    {
     "name": "TAYFUN ECZANESİ",
@@ -571,7 +633,8 @@
     "note": "24:00'DEN SONRA- BOZYAKA",
     "phone": "02322034892",
     "lat": 38.361256,
-    "lng": 27.10151
+    "lng": 27.10151,
+    "approx": false
    },
    {
     "name": "ASRIN ECZANESİ",
@@ -580,7 +643,8 @@
     "note": "",
     "phone": "02324461310",
     "lat": 38.426146,
-    "lng": 27.139318
+    "lng": 27.139318,
+    "approx": false
    },
    {
     "name": "FUNDA ECZANESİ",
@@ -589,7 +653,8 @@
     "note": "",
     "phone": "02323429402",
     "lat": 38.4517,
-    "lng": 27.248269
+    "lng": 27.248269,
+    "approx": false
    },
    {
     "name": "ÜSKÜP ECZANESİ",
@@ -598,7 +663,8 @@
     "note": "24:00A KADAR",
     "phone": "02329938979",
     "lat": 38.539041,
-    "lng": 27.039406
+    "lng": 27.039406,
+    "approx": false
    },
    {
     "name": "ZEYTİNALANI ECZANESİ",
@@ -607,7 +673,8 @@
     "note": "",
     "phone": "02327664043",
     "lat": 38.368004,
-    "lng": 26.836762
+    "lng": 26.836762,
+    "approx": false
    },
    {
     "name": "GÜLCE ECZANESİ",
@@ -616,7 +683,8 @@
     "note": "",
     "phone": "02327421677",
     "lat": 38.078202,
-    "lng": 26.956477
+    "lng": 26.956477,
+    "approx": false
    },
    {
     "name": "TEOS ECZANESİ",
@@ -625,7 +693,8 @@
     "note": "",
     "phone": "02323939831",
     "lat": 38.19121,
-    "lng": 26.784998
+    "lng": 26.784998,
+    "approx": false
    },
    {
     "name": "İNCİRALTI ECZANESİ",
@@ -634,7 +703,8 @@
     "note": "",
     "phone": "02322596363",
     "lat": 38.393171,
-    "lng": 27.034502
+    "lng": 27.034502,
+    "approx": false
    },
    {
     "name": "ÖZLEMİN ECZANESİ",
@@ -643,7 +713,8 @@
     "note": "",
     "phone": "02323441111",
     "lat": 38.4728,
-    "lng": 27.201424
+    "lng": 27.201424,
+    "approx": false
    },
    {
     "name": "ÇESMEALTI ECZANESİ",
@@ -652,7 +723,8 @@
     "note": "",
     "phone": "02327551738",
     "lat": 38.395039,
-    "lng": 26.746881
+    "lng": 26.746881,
+    "approx": false
    },
    {
     "name": "AKTAŞ ECZANESİ",
@@ -661,7 +733,8 @@
     "note": "",
     "phone": "02327547535",
     "lat": 38.320716,
-    "lng": 26.757181
+    "lng": 26.757181,
+    "approx": false
    }
   ]
  }

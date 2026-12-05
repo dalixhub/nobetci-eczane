@@ -3,6 +3,7 @@
 const CITIES = [
   { slug: "ankara", name: "Ankara", center: [39.93, 32.85] },
   { slug: "izmir", name: "İzmir", center: [38.42, 27.14] },
+  { slug: "gaziantep", name: "Gaziantep", center: [37.066, 37.383] },
 ];
 const NEAR_COUNT = 3;
 const FAR_KM = 50; // en yakın eczane bundan uzaksa kullanıcı başka şehirde sayılır
@@ -101,13 +102,18 @@ function formatPhone(p) {
   return p.length === 11 ? `${p.slice(0, 4)} ${p.slice(4, 7)} ${p.slice(7, 9)} ${p.slice(9)}` : p;
 }
 
+// Konumu yaklaşık olan eczanelerde yol tarifi koordinat yerine ad + adresle aranır.
 function actionsHtml(p) {
-  const dir = `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}`;
+  const destination = p.approx ? encodeURIComponent(`${p.name}, ${p.address}, ${p.district}, ${state.data.city}`) : `${p.lat},${p.lng}`;
+  const dir = `https://www.google.com/maps/dir/?api=1&destination=${destination}`;
   return `<div class="actions">
     <a class="primary" href="${dir}" target="_blank" rel="noopener">Yol tarifi</a>
     ${p.phone ? `<a href="tel:${esc(p.phone)}">Ara · ${esc(formatPhone(p.phone))}</a>` : ""}
   </div>`;
 }
+
+const distanceLabel = (p) => (p.approx ? "~" : "") + formatDistance(p.km);
+const approxHtml = (p) => (p.approx ? `<p class="item-approx">Konum yaklaşık (ilçe merkezi). Yol tarifi adresle aranır.</p>` : "");
 
 // ---------- veri ----------
 
@@ -163,7 +169,7 @@ function render({ fit = false, animate = true } = {}) {
   markers = rows.map((p) => {
     const icon = L.divIcon({
       className: "",
-      html: `<div class="pin${p.rank ? " near" : ""}"><span>${p.rank || "E"}</span></div>`,
+      html: `<div class="pin${p.rank ? " near" : ""}${p.approx ? " approx" : ""}"><span>${p.rank || (p.approx ? "~" : "E")}</span></div>`,
       iconSize: [28, 28],
       iconAnchor: [14, 28],
       popupAnchor: [0, -26],
@@ -171,7 +177,8 @@ function render({ fit = false, animate = true } = {}) {
     const m = L.marker([p.lat, p.lng], { icon, title: p.name, zIndexOffset: p.rank ? 1000 - p.rank : 0 })
       .bindPopup(
         `<strong class="item-name">${esc(p.name)}</strong>
-         <div class="item-district">${esc(p.district)}${p.km != null ? ` · ${formatDistance(p.km)}` : ""}</div>
+         <div class="item-district">${esc(p.district)}${p.km != null ? ` · ${distanceLabel(p)}` : ""}</div>
+         ${approxHtml(p)}
          <p class="item-addr">${esc(p.address)}</p>
          ${p.note ? `<p class="item-note">${esc(p.note)}</p>` : ""}
          ${actionsHtml(p)}`
@@ -187,9 +194,10 @@ function render({ fit = false, animate = true } = {}) {
           (p) => `<li class="item${p.rank ? " near" : ""}${p.id === state.selected ? " selected" : ""}" data-id="${esc(p.id)}">
         <div class="item-top">
           <span class="item-name">${p.rank ? `${p.rank}. ` : ""}${esc(p.name)}</span>
-          ${p.km != null ? `<span class="item-dist">${formatDistance(p.km)}</span>` : ""}
+          ${p.km != null ? `<span class="item-dist">${distanceLabel(p)}</span>` : ""}
         </div>
         <div class="item-district">${esc(p.district)}</div>
+        ${approxHtml(p)}
         <p class="item-addr">${esc(p.address)}</p>
         ${p.note ? `<p class="item-note">${esc(p.note)}</p>` : ""}
         ${actionsHtml(p)}
