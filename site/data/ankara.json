@@ -3,550 +3,8 @@
  "source": "https://www.aeo.org.tr/nobetci-eczaneler",
  "source_name": "Ankara Eczacı Odası",
  "nobet_degisim": "",
- "updated_at": "2026-12-09T08:36:10+03:00",
+ "updated_at": "2026-12-10T12:27:46+03:00",
  "days": {
-  "2026-12-08": [
-   {
-    "name": "SOYDAN ECZANESİ",
-    "district": "Çankaya",
-    "address": "İşçi Blokları Mah. Muhsin Yazıcıoğlu Cad. No:43/B Bagi's Plaza Çankaya/ ANKARA",
-    "note": "Adliye Ek Binası yanı",
-    "phone": "03123096666",
-    "lat": 39.895626127607,
-    "lng": 32.811098769307,
-    "approx": false
-   },
-   {
-    "name": "MADENOĞLU ECZANESİ",
-    "district": "Çankaya",
-    "address": "Bahçelievler Mah. Kazakistan Cad. No:1/A Çankaya/ ANKARA",
-    "note": "Gazi Ünv.Tıp Fak.Hast.kar.",
-    "phone": "03122152690",
-    "lat": 39.932187071103,
-    "lng": 32.822889089584,
-    "approx": false
-   },
-   {
-    "name": "YEŞİLEVLER ECZANESİ",
-    "district": "Yenimahalle",
-    "address": "Yeşilevler Mah. 924 Cad. No:46 Yenimahalle/ ANKARA",
-    "note": "(Selçuklu Cad.No:46 Nisa Apartmanı)",
-    "phone": "03123321313",
-    "lat": 39.975978839372,
-    "lng": 32.785666063428,
-    "approx": false
-   },
-   {
-    "name": "ZÜLAL ECZANESİ",
-    "district": "Mamak",
-    "address": "Tıp Fakültesi Cad. No:16/A Abidinpaşa/ Mamak/ ANKARA",
-    "note": "Abidinpaşa girişi",
-    "phone": "03123626261",
-    "lat": 39.930924226967,
-    "lng": 32.88557767868,
-    "approx": false
-   },
-   {
-    "name": "SEMA ECZANESİ",
-    "district": "Mamak",
-    "address": "Mutlu Mah. İmam Alim Sultan Cad. No:95 Mamak/ANKARA",
-    "note": "Mutlu Sağlık Ocağı yanı",
-    "phone": "05527276868",
-    "lat": 39.910748470265,
-    "lng": 32.898373911157,
-    "approx": false
-   },
-   {
-    "name": "FERİDE ECZANESİ",
-    "district": "Çankaya",
-    "address": "Nenehatun Cad. No:63/A G.O.P. /Çankaya/ ANKARA",
-    "note": "Turkuaz Göz Hast. Yanı",
-    "phone": "03124361855",
-    "lat": 39.898921660906,
-    "lng": 32.868304252625,
-    "approx": false
-   },
-   {
-    "name": "GÜLŞAH ECZANESİ",
-    "district": "Çankaya",
-    "address": "Yıldızevler Mah. Kişinev Cad. No:7/B Çankaya/ANKARA",
-    "note": "",
-    "phone": "03124430871",
-    "lat": 39.878114856324,
-    "lng": 32.859587073326,
-    "approx": false
-   },
-   {
-    "name": "TEPE ECZANESİ",
-    "district": "Çankaya",
-    "address": "Kızılay Mah. Menekşe 1 Cad. No:10A/A Kızılay/Çankaya/ ANKARA",
-    "note": "",
-    "phone": "03124180356",
-    "lat": 39.922795395718,
-    "lng": 32.852017879486,
-    "approx": false
-   },
-   {
-    "name": "ATANUR ECZANESİ",
-    "district": "Altındağ",
-    "address": "Hacettepe Mah.Mehmet Akif Ersoy Sok. No:19 Hamamönü/ Altındağ/ ANKARA",
-    "note": "Hacettepe Diş Hekimliği karşısı",
-    "phone": "03129792939",
-    "lat": 39.932172673989,
-    "lng": 32.865776270628,
-    "approx": false
-   },
-   {
-    "name": "OĞUZ HAN ECZANESİ",
-    "district": "Keçiören",
-    "address": "Adnan Yüksel Cad. No.64B Etlik/Keçiören/ ANKARA",
-    "note": "",
-    "phone": "03123401140",
-    "lat": 39.982640625118,
-    "lng": 32.83081337031,
-    "approx": false
-   },
-   {
-    "name": "YENİ ETLİK ECZANESİ",
-    "district": "Keçiören",
-    "address": "General Dr.Tevfik Sağlam Cad. No:68/C Aşağı Eğlence /Etlik/ Keçiören/ ANKARA",
-    "note": "",
-    "phone": "03123214249",
-    "lat": 39.972195231407,
-    "lng": 32.842919826508,
-    "approx": false
-   },
-   {
-    "name": "GÜNEŞ ECZANESİ",
-    "district": "Altındağ",
-    "address": "Yıldıztepe Mah. 169.cad.No:28/C Altındağ/ANKARA",
-    "note": "Durmuş Ali Yaman ASM Karşısı",
-    "phone": "05016088454",
-    "lat": 39.976906852471,
-    "lng": 32.894614694378,
-    "approx": false
-   },
-   {
-    "name": "SARIKATİPOĞLU ECZANESİ",
-    "district": "Keçiören",
-    "address": "Köşk Mah.Anavatan Cad. No:24 Keçiören / ANKARA",
-    "note": "Özel Keçiören Hastanesi Yanı",
-    "phone": "03123811838",
-    "lat": 40.001956901388,
-    "lng": 32.87324488163,
-    "approx": false
-   },
-   {
-    "name": "MERVE ECZANESİ",
-    "district": "Keçiören",
-    "address": "Atapark Mah.Aşıkveysel Cad.No:36/B Keçiören/ANKARA",
-    "note": "Atapark Polis Karakolu yakını",
-    "phone": "03123791314",
-    "lat": 40.003884119403,
-    "lng": 32.843585014343,
-    "approx": false
-   },
-   {
-    "name": "AYBALA ECZANESİ",
-    "district": "Çankaya",
-    "address": "Aşağı Öveçler Mah. Kabil Cad. No:30/B Çankaya/ ANKARA",
-    "note": "Kandil Camii'nin Karşısı",
-    "phone": "05302387801",
-    "lat": 39.889873226271,
-    "lng": 32.828954090983,
-    "approx": false
-   },
-   {
-    "name": "SEYMEN ECZANESİ",
-    "district": "Çankaya",
-    "address": "Karapınar Mah. Dikmen Cad.No:434/B Çankaya/ANKARA",
-    "note": "",
-    "phone": "03124752035",
-    "lat": 39.86535187219,
-    "lng": 32.819182539315,
-    "approx": false
-   },
-   {
-    "name": "ALYA ECZANESİ",
-    "district": "Sincan",
-    "address": "Tandoğan Mah. Yeliz Sokak No:8/A Sincan/ANKARA",
-    "note": "Yıldız Park Düğün Salonu Çaprazı",
-    "phone": "03122707079",
-    "lat": 39.959803387075,
-    "lng": 32.564910801411,
-    "approx": false
-   },
-   {
-    "name": "BERİL BULUT ECZANESİ",
-    "district": "Çankaya",
-    "address": "Beytepe Mah. 5387.Cad. No:27/D2 Çankaya/ ANKARA",
-    "note": "Lotus Beytepe Migros yanı",
-    "phone": "03125045152",
-    "lat": 39.855993243437,
-    "lng": 32.712520211935,
-    "approx": false
-   },
-   {
-    "name": "VİTALİS ECZANESİ",
-    "district": "Çankaya",
-    "address": "Konutkent Mah. Dumlupınar Bulvarı No:381-AV 30 Nolu İşyeri",
-    "note": "SİSA Kule Altı",
-    "phone": "05357456483",
-    "lat": 39.884375055202,
-    "lng": 32.665024325252,
-    "approx": false
-   },
-   {
-    "name": "BUYRUK ECZANESİ",
-    "district": "Yenimahalle",
-    "address": "Tepealtı Mah. İvedik Cad. No:268/B Yenimahalle/ANKARA",
-    "note": "Özel Ortadoğu Hastanesinin Karşısı",
-    "phone": "03123451548",
-    "lat": 39.964262232592,
-    "lng": 32.800729013979,
-    "approx": false
-   },
-   {
-    "name": "EREM ECZANESİ",
-    "district": "Sincan",
-    "address": "Saraycık Mah. 2432 Cad.T/2-A İş Merkezi No:3/1C Sincan/ANKARA",
-    "note": "Seyit Onbaşı Camii yanı",
-    "phone": "03125444918",
-    "lat": 39.939588586613,
-    "lng": 32.593279927969,
-    "approx": false
-   },
-   {
-    "name": "VERA ECZANESİ",
-    "district": "Yenimahalle",
-    "address": "Ergazi Mah.1826. Sok. Dilek Çarşısı No:20/6 Batıkent /Yenimahalle/ ANKARA",
-    "note": "",
-    "phone": "03122507729",
-    "lat": 39.957862589589,
-    "lng": 32.709925174713,
-    "approx": false
-   },
-   {
-    "name": "MUTLU ECZANESİ",
-    "district": "Yenimahalle",
-    "address": "Yeni Batı Mah. 2382. Sok. No:10/A Batıkent/Yenimahalle/ ANKARA",
-    "note": "Y.Mah.Devlet Has.Arkası-Villalar içi",
-    "phone": "03122571122",
-    "lat": 39.977021440146,
-    "lng": 32.690385040405,
-    "approx": false
-   },
-   {
-    "name": "NUR SEDA ECZANESİ",
-    "district": "Pursaklar",
-    "address": "Fatih Mah. Yavuz Bulvarı Gamze Sok. No:1/A Pursaklar/ ANKARA",
-    "note": "A-Life Hastanesi Yanı",
-    "phone": "03123280086",
-    "lat": 40.042667570898,
-    "lng": 32.90657132864,
-    "approx": false
-   },
-   {
-    "name": "VERESELİ YENİ EKİN ECZANESİ",
-    "district": "Etimesgut",
-    "address": "Eryaman Mah.Türkkonut Blokları Akcenter AVM 262.Sokak No:6/60 Etimesgut/ANKARA",
-    "note": "Eryaman 7.Nolu ASM Karşısı",
-    "phone": "03122446147",
-    "lat": 39.978110784239,
-    "lng": 32.618703246117,
-    "approx": false
-   },
-   {
-    "name": "ÖZGE ECZANESİ",
-    "district": "Sincan",
-    "address": "Fevzi Çakmak Mah. Yakup Kadri Karaosmanoğlu Sok. No:7BA",
-    "note": "Yenikent ASM Yanı",
-    "phone": "05437417382",
-    "lat": 40.012162011518,
-    "lng": 32.517564616051,
-    "approx": false
-   },
-   {
-    "name": "HAYAT ECZANESİ",
-    "district": "Etimesgut",
-    "address": "Ayyıldız Mah. 1624.Cad. Trendlife AVM No:3-B/15 Elvankent/ Etimesgut/ ANKARA",
-    "note": "Trendlife AVM-Cumapazar yeri yanı",
-    "phone": "03122602853",
-    "lat": 39.941357417705,
-    "lng": 32.615114450455,
-    "approx": false
-   },
-   {
-    "name": "BURCU ECZANESİ",
-    "district": "Etimesgut",
-    "address": "Alsancak Mah. 2167.Sokak No:9/B Etimesgut/ ANKARA",
-    "note": "",
-    "phone": "03125028072",
-    "lat": 39.930751458205,
-    "lng": 32.649682760239,
-    "approx": false
-   },
-   {
-    "name": "BAĞLICA BULVAR ECZANESİ",
-    "district": "Etimesgut",
-    "address": "Bağlıca Mah. Bağlıca Bulvarı No:60/G Bağlıca/ Etimesgut/ ANKARA",
-    "note": "Ziraat Bankası yanı",
-    "phone": "03122345323",
-    "lat": 39.898053293485,
-    "lng": 32.643980383873,
-    "approx": false
-   },
-   {
-    "name": "YAŞİN ECZANESİ",
-    "district": "Gölbaşı",
-    "address": "Seğmenler Mah. 3263.Sokak No:2-I Gölbaşı/ANKARA",
-    "note": "Gölbaşı Devlet Hastanesi yanı",
-    "phone": "03125129020",
-    "lat": 39.790636719882,
-    "lng": 32.82830281416,
-    "approx": false
-   },
-   {
-    "name": "ALP ECZANESİ",
-    "district": "Kızılcahamam",
-    "address": "Akçay Mah. Cengiz Topel Cad. No:45/C Kızılcahamam/ ANKARA",
-    "note": "",
-    "phone": "03127366470",
-    "lat": 40.474008674138,
-    "lng": 32.650022513931,
-    "approx": false
-   },
-   {
-    "name": "YENİ AYŞEM ECZANESİ",
-    "district": "Kalecik",
-    "address": "Halit Cevri Aslangil Mah.20. Sok.No:14/C Kalecik/ANKARA",
-    "note": "",
-    "phone": "03128570859",
-    "lat": 40.097114480436,
-    "lng": 33.408908843994,
-    "approx": false
-   },
-   {
-    "name": "KAZAN ÇİÇEK ECZANESİ",
-    "district": "Kazan",
-    "address": "Atatürk Mah. Mehmet Akif Ersoy Cad. No:27/D Kahramankazan / ANKARA",
-    "note": "",
-    "phone": "05551040409",
-    "lat": 40.202259979083,
-    "lng": 32.679688104363,
-    "approx": false
-   },
-   {
-    "name": "BALIŞEYH ECZANESİ",
-    "district": "Kırıkkale",
-    "address": "Yeni Mah. 43.Sok. No:14/B Balışeyh/KIRIKKALE",
-    "note": "Balışeyh Toplum Sağlığı Merkezi Karşısı",
-    "phone": "03182333318",
-    "lat": 39.916098977986,
-    "lng": 33.715695217252,
-    "approx": false
-   },
-   {
-    "name": "KARAKEÇİLİ ECZANESİ",
-    "district": "Karakeçili",
-    "address": "Fatih Sultan Mehmet Mah.Hürriyet Cad.No:4/A Karakeçili/ KIRIKKALE",
-    "note": "",
-    "phone": "03184743643",
-    "lat": 39.993750206346,
-    "lng": 33.533243363199,
-    "approx": false
-   },
-   {
-    "name": "UĞUR ECZANESİ",
-    "district": "Nallıhan",
-    "address": "Yazı Mah. Ankara Cad. No:2 Nallıhan / ANKARA",
-    "note": "",
-    "phone": "03127853536",
-    "lat": 40.178873314347,
-    "lng": 31.343994140625,
-    "approx": false
-   },
-   {
-    "name": "MEHMET AKİF ECZANESİ",
-    "district": "Polatlı",
-    "address": "Mehmet Akif Mah. İnci Sok. No:11/B Polatlı/ANKARA",
-    "note": "3 Nolu Sağlık Ocağı Karşısı",
-    "phone": "03126221121",
-    "lat": 39.592813151772,
-    "lng": 32.139882657634,
-    "approx": false
-   },
-   {
-    "name": "EMRELLİ ECZANESİ",
-    "district": "Beypazarı",
-    "address": "Beytepe Mah. Hoca Ahmet Yesevi Sok. No:18/20 Beypazarı/ANKARA",
-    "note": "Eski Müftülük karşısı",
-    "phone": "03127631162",
-    "lat": 40.162936095519,
-    "lng": 31.914339065552,
-    "approx": false
-   },
-   {
-    "name": "DAMAR ECZANESİ",
-    "district": "Elmadağ",
-    "address": "Kemalpaşa Mah. Arif Çalış Cad. No:19/B Elmadağ/Ankara",
-    "note": "Elmadağ Müftülük Karşısı",
-    "phone": "03128631808",
-    "lat": 39.91997,
-    "lng": 33.229774,
-    "approx": false
-   },
-   {
-    "name": "MÜFTÜOĞLU ECZANESİ",
-    "district": "Diğer",
-    "address": "LALAHAN _Lalahan Mah.Lalapaşa Cad.3/B Lalahan/ / ANKARA ((312865 18 85)",
-    "note": "“ÖZEL NÖBET BÖLGESİ LÜTFEN ECZANEYİ TELEFON İLE ARAYİNİZ.\"",
-    "phone": "05408651885",
-    "lat": 39.970676179525,
-    "lng": 33.114105784334,
-    "approx": false
-   },
-   {
-    "name": "TEMELLİ PINAR ECZANESİ",
-    "district": "Sincan",
-    "address": "TEMELLİ-İstiklal Mah. Hürriyet Cad. No:30/A Temelli/ Sincan Gece Saat 21:00'e Kadar Açıktır.",
-    "note": "ÖZEL NÖBET BÖLGESİDİR. LÜTFEN TELEFON EDİNİZ.",
-    "phone": "05069267388",
-    "lat": 39.728919883625,
-    "lng": 32.35861748457,
-    "approx": false
-   },
-   {
-    "name": "MERAL UZUNÖZ ECZANESİ",
-    "district": "Şereflikoçhisar",
-    "address": "Yeni Mah. İsmetpaşa Cad. No:2 Şereflikoçhisar/ANKARA",
-    "note": "",
-    "phone": "03126876218",
-    "lat": 38.938855772901,
-    "lng": 33.543542325497,
-    "approx": false
-   },
-   {
-    "name": "SEYMEN ECZANESİ",
-    "district": "Yahşihan",
-    "address": "Yenişehir Mah. Dr. Melike Sargın Sok. No:1/B Yahşihan/ KIRIKKALE",
-    "note": "Starbucks Coffee-Diş Hekimliği Karşısı",
-    "phone": "03185023131",
-    "lat": 39.870072394501,
-    "lng": 33.455055579543,
-    "approx": false
-   },
-   {
-    "name": "AYÇA ECZANESİ",
-    "district": "Kırıkkale",
-    "address": "Kurtuluş Mah.(Eski Toprak Mh) Menderes Cad. No:76/B Merkez/KIRIKKALE",
-    "note": "ŞOK Market - GO Benzin İstasyonu Karşısı",
-    "phone": "03182101099",
-    "lat": 39.840421439624,
-    "lng": 33.513418436112,
-    "approx": false
-   },
-   {
-    "name": "EVREN ECZANESİ",
-    "district": "Kırıkkale",
-    "address": "Bağlarbaşı Mah. Dr.Mehmet Ay Cad. No:7 Merkez/KIRIKKALE",
-    "note": "(Yüksek İhtisas Hastanesi karşısı)",
-    "phone": "03182340499",
-    "lat": 39.861534866994,
-    "lng": 33.480770587921,
-    "approx": false
-   },
-   {
-    "name": "YEŞİLTEPE ANADOLU ECZANESİ",
-    "district": "Akyurt",
-    "address": "Yeşiltepe Mah. Mezbaha Cad. No:8/B Akyurt/ ANKARA",
-    "note": "Yeni Devlet Hastanesi Karşısı",
-    "phone": "05510780096",
-    "lat": 40.137953905636,
-    "lng": 33.088811673224,
-    "approx": false
-   },
-   {
-    "name": "YENİ BAYSAL ECZANESİ",
-    "district": "Mamak",
-    "address": "Çağlayan Mah.Anadolu Cad. No:146/B Mamak/ ANKARA",
-    "note": "Numune Hast.Mamak Semt Polikliniği",
-    "phone": "03123703707",
-    "lat": 39.928756358766,
-    "lng": 32.911257147789,
-    "approx": false
-   },
-   {
-    "name": "AYŞECAN ECZANESİ",
-    "district": "Altındağ",
-    "address": "Beşikkaya Mah.2015.Sok. No:4/A Altındağ/ ANKARA",
-    "note": "EkinÇamlık ASM--Köyparkı çaprazı",
-    "phone": "03123764222",
-    "lat": 39.971430570809,
-    "lng": 32.953233718872,
-    "approx": false
-   },
-   {
-    "name": "HAYAT ECZANESİ",
-    "district": "Haymana",
-    "address": "Ankara Cad. No:12/A Haymana / ANKARA",
-    "note": "",
-    "phone": "03126581220",
-    "lat": 39.429828885208,
-    "lng": 32.492065429688,
-    "approx": false
-   },
-   {
-    "name": "GÜDÜL ECZANESİ",
-    "district": "Güdül",
-    "address": "Yukarı Mah. Gençlik Cad. No:8/A Güdül/ANKARA",
-    "note": "ÖZEL NÖBET BÖLGESİDİR.GECE 22.00YE KADAR AÇIKTIR. LÜTFEN TELEFON EDİNİZ!",
-    "phone": "03127281533",
-    "lat": 40.210246709895,
-    "lng": 32.244513162566,
-    "approx": false
-   },
-   {
-    "name": "CENNET ECZANESİ",
-    "district": "Delice",
-    "address": "Cumhuriyet Mah.Ankara Cad. No:34/A Delice KIRIKKALE",
-    "note": "",
-    "phone": "03186185433",
-    "lat": 39.943547507072,
-    "lng": 34.032409787178,
-    "approx": false
-   },
-   {
-    "name": "KESKİN MERKEZ ECZANESİ",
-    "district": "Keskin",
-    "address": "Yenice Mah. Prof. Dr. Beşir Atalay Cad. No:18/A Keskin/Kırıkkale",
-    "note": "",
-    "phone": "03185152023",
-    "lat": 39.67366974166,
-    "lng": 33.615289656445,
-    "approx": false
-   },
-   {
-    "name": "ŞULEM ECZANESİ",
-    "district": "Çubuk",
-    "address": "Barbaros Mah. Çalışkan Sok. No:27/A Çubuk/ANKARA",
-    "note": "Barbaros İlköğretim Okulu yanı",
-    "phone": "03128378623",
-    "lat": 40.24279359253,
-    "lng": 33.024071060154,
-    "approx": false
-   },
-   {
-    "name": "CANGÜL ECZANESİ",
-    "district": "Sincan",
-    "address": "Ulubatlı Hasan Mah.Candan Sok. No:3/2 Fatih/Sincan/ ANKARA",
-    "note": "Çarşamba Pazarı İçi-ASM Karşısı",
-    "phone": "03122729057",
-    "lat": 39.992405,
-    "lng": 32.5944069,
-    "approx": false
-   }
-  ],
   "2026-12-09": [
    {
     "name": "ÖZGÜR DORUK ECZANESİ",
@@ -1066,6 +524,528 @@
     "phone": "05559893544",
     "lat": 40.017724218792,
     "lng": 32.524589921704,
+    "approx": false
+   }
+  ],
+  "2026-12-10": [
+   {
+    "name": "FİTOFARM ECZANESİ",
+    "district": "Çankaya",
+    "address": "Kızılırmak Mah. Ufuk Üniversitesi Cad. Başkent Gaz Kule No:13/A-1 Çukurambar/ Çankaya/ ANKARA",
+    "note": "Çukurambar Başkent Gaz yanı",
+    "phone": "03125034008",
+    "lat": 39.907582097746,
+    "lng": 32.808720686949,
+    "approx": false
+   },
+   {
+    "name": "BONCUK ECZANESİ",
+    "district": "Çankaya",
+    "address": "3.Cad. No:47/A Bahçelievler / Çankaya/ ANKARA",
+    "note": "PTT Telekom 100MT ilerisi",
+    "phone": "03122211191",
+    "lat": 39.927213716245,
+    "lng": 32.826890945435,
+    "approx": false
+   },
+   {
+    "name": "ÇINAR ECZANESİ",
+    "district": "Yenimahalle",
+    "address": "Yukarı Yahyalar Mah. İvedik Cad. No:480/H Yenimahalle/ ANKARA",
+    "note": "Yahyalar Merkez Cami Karşısı",
+    "phone": "03123350700",
+    "lat": 39.982937089033,
+    "lng": 32.776851654053,
+    "approx": false
+   },
+   {
+    "name": "DOLUNAY ECZANESİ",
+    "district": "Yenimahalle",
+    "address": "Demetlale Mh. 408.Cd.(Prof.Dr.Haydar Baş Cad) No.18/A Demetevler /Yenimahalle/ ANKARA",
+    "note": "Eski 1. Cad.Demetevler Metro yakını",
+    "phone": "03123347400",
+    "lat": 39.965534997054,
+    "lng": 32.792632430792,
+    "approx": false
+   },
+   {
+    "name": "ÖZER ECZANESİ",
+    "district": "Mamak",
+    "address": "Akdere Mah. 396 Sok. No:2/B Akdere/Mamak ANKARA",
+    "note": "",
+    "phone": "05413653491",
+    "lat": 39.919131758244,
+    "lng": 32.887814640999,
+    "approx": false
+   },
+   {
+    "name": "ANADOLU MAMAK ECZANESİ",
+    "district": "Mamak",
+    "address": "Bahçeleriçi Mah. 1. Cad. No:2/24 Mamak / ANKARA",
+    "note": "Mamak Düğün Salonu karşısı",
+    "phone": "03123697677",
+    "lat": 39.931558737071,
+    "lng": 32.913453876972,
+    "approx": false
+   },
+   {
+    "name": "MİMOZA ECZANESİ",
+    "district": "Çankaya",
+    "address": "Sancak Mah. Tiflis Cad. No:31/A Çankaya/ANKARA",
+    "note": "Keroş Ev Yemekleri Yanı",
+    "phone": "03124420440",
+    "lat": 39.8731969,
+    "lng": 32.8639583,
+    "approx": false
+   },
+   {
+    "name": "MALTEPE ECZANESİ",
+    "district": "Çankaya",
+    "address": "GMK Bulvarı Maltepe Mah. No:77/A Maltepe/Çankaya/ANKARA",
+    "note": "KOÇ YURDU yanı",
+    "phone": "03122315227",
+    "lat": 39.929426883209,
+    "lng": 32.845655679703,
+    "approx": false
+   },
+   {
+    "name": "DÖRTYOL ECZANESİ",
+    "district": "Altındağ",
+    "address": "Hacettepe Mah. Kestane Cad. Yenikök Sok. No:1/22(B) Ulucanlar/ Altındağ/ ANKARA",
+    "note": "Kukla Keb.Kar.-Ulucanlar Cez.Müz.Karşı ara",
+    "phone": "03123204893",
+    "lat": 39.936346682005,
+    "lng": 32.872123718262,
+    "approx": false
+   },
+   {
+    "name": "EZGİM ECZANESİ",
+    "district": "Keçiören",
+    "address": "General Tevfik Sağlam Cad. No:144/B Etlik/Keçiören/Ankara",
+    "note": "Etlik Lokman Hek.Hast. karşısı",
+    "phone": "03123222264",
+    "lat": 39.97980848211,
+    "lng": 32.837062515409,
+    "approx": false
+   },
+   {
+    "name": "KIZILCAHAMAM ECZANESİ",
+    "district": "Altındağ",
+    "address": "Ulubey Mah. Şehit Hasan Tahsin Cad. No:14/H Yeniyol/ Altındağ /ANKARA",
+    "note": "Ulubey ASM karşısı",
+    "phone": "03123510026",
+    "lat": 39.966061261404,
+    "lng": 32.911584377289,
+    "approx": false
+   },
+   {
+    "name": "GÜNERDEM ECZANESİ",
+    "district": "Keçiören",
+    "address": "Tepebaşı Mah. Fatih Cad. No:109/C Keçiören/ANKARA",
+    "note": "Fatih Taksi Durağı Karşısı",
+    "phone": "03123602960",
+    "lat": 39.985491146886,
+    "lng": 32.863591611385,
+    "approx": false
+   },
+   {
+    "name": "AKTEPE ECZANESİ",
+    "district": "Keçiören",
+    "address": "Adnan Menderes Mah. Özyurt Cad. No:26/B Aktepe/ Keçiören / ANKARA",
+    "note": "Aktepe Stadı yanı",
+    "phone": "03123801225",
+    "lat": 40.000325503753,
+    "lng": 32.878700494766,
+    "approx": false
+   },
+   {
+    "name": "ÇEVİK ECZANESİ",
+    "district": "Çankaya",
+    "address": "Huzur Mh. 1109 Sok.No:3/B Çankaya/ANKARA",
+    "note": "(Dikmen Cad.N:390)/ Keklikpınarı",
+    "phone": "03124761640",
+    "lat": 39.86888869177,
+    "lng": 32.823693752289,
+    "approx": false
+   },
+   {
+    "name": "ANIL-S ECZANESİ",
+    "district": "Çankaya",
+    "address": "Sokullu Mehmet Paşa Cad. No:16/A Dikmen /Çankaya/ ANKARA",
+    "note": "",
+    "phone": "03124825646",
+    "lat": 39.894723763817,
+    "lng": 32.834422588348,
+    "approx": false
+   },
+   {
+    "name": "DAMLA ECZANESİ",
+    "district": "Sincan",
+    "address": "Akşemsettin Mah. Kızılırmak Sok. No:89/A-B Sincan / ANKARA",
+    "note": "Evcil Hayvanlar Parkı kar.",
+    "phone": "03122690747",
+    "lat": 39.970772791407,
+    "lng": 32.59375333786,
+    "approx": false
+   },
+   {
+    "name": "YİĞİT ECZANESİ",
+    "district": "Sincan",
+    "address": "Yaşar Kemal Cad. Pınarbaşı Mah. No:90/A Sincan / ANKARA",
+    "note": "",
+    "phone": "03122635022",
+    "lat": 39.950159506469,
+    "lng": 32.568512409925,
+    "approx": false
+   },
+   {
+    "name": "BEYSUKENT ECZANESİ",
+    "district": "Çankaya",
+    "address": "Dicle Cad. No:39/B Beysukent/Çankaya/ANKARA",
+    "note": "",
+    "phone": "03122352255",
+    "lat": 39.896398837898,
+    "lng": 32.724253535271,
+    "approx": false
+   },
+   {
+    "name": "YAŞAMKENT ECZANESİ",
+    "district": "Çankaya",
+    "address": "Yaşamkent Mah.3059.Sok.No:4/A Çayyolu/ Çankaya/ Ankara",
+    "note": "G.Ü.Çayyolu Semt.Pol.kar.",
+    "phone": "03122175517",
+    "lat": 39.87050624217,
+    "lng": 32.664569020271,
+    "approx": false
+   },
+   {
+    "name": "AKBATI KENT ECZANESİ",
+    "district": "Yenimahalle",
+    "address": "Turgut Özal Mah. 2141. Cad. No:4/9 I Blok No:30 Batıkent/ Yenimahalle/ ANKARA",
+    "note": "Akkent ParadiseGarden Cd.Dükkanlar",
+    "phone": "03125772455",
+    "lat": 39.990540409361,
+    "lng": 32.712135314941,
+    "approx": false
+   },
+   {
+    "name": "AYSEL ECZANESİ",
+    "district": "Yenimahalle",
+    "address": "İnönü Mah.Rajiv Gandi Cad. 1793. Sok. Özmen Çarşısı No:5/2 Batıkent /Yenimahalle/ANKARA",
+    "note": "ŞOK Market yanı",
+    "phone": "03122501949",
+    "lat": 39.955477635894,
+    "lng": 32.730159759521,
+    "approx": false
+   },
+   {
+    "name": "EYLÜL ECZANESİ",
+    "district": "Sincan",
+    "address": "Gazi Osman Paşa Mah. Kaygusuz Cad. Geçit Sok. No:3/C Fatih /Sincan/ ANKARA",
+    "note": "GOP Cami Altı",
+    "phone": "03122720020",
+    "lat": 39.989903363852,
+    "lng": 32.574725042505,
+    "approx": false
+   },
+   {
+    "name": "PURSAKLAR HÜLYA ECZANESİ",
+    "district": "Pursaklar",
+    "address": "Merkez Mah. Yavuz Bulvarı No:71/A Pursaklar/ANKARA",
+    "note": "Pursaklar Hicret Cami yolu",
+    "phone": "03125271862",
+    "lat": 40.045191160202,
+    "lng": 32.89735579611,
+    "approx": false
+   },
+   {
+    "name": "ZENGİN ECZANESİ",
+    "district": "Etimesgut",
+    "address": "Şehit Osman Avcı Mah. Kaplan Cad. No:8 Eryaman/Etimesgut/ ANKARA",
+    "note": "Eryaman MNG Kargo Sağa girince",
+    "phone": "03125032300",
+    "lat": 39.970390453604,
+    "lng": 32.658896149533,
+    "approx": false
+   },
+   {
+    "name": "ŞENER ECZANESİ",
+    "district": "Sincan",
+    "address": "Mustafa Kemal Mah. Orhangazi Cad. No:51/A Yenikent/ Sincan/ ANKARA",
+    "note": "2 Nolu Sağlık Ocağı Karşısı",
+    "phone": "03122775859",
+    "lat": 40.0014182,
+    "lng": 32.5198353,
+    "approx": false
+   },
+   {
+    "name": "TURKUAZ ECZANESİ",
+    "district": "Etimesgut",
+    "address": "Atakent Mah. Şehit Celal İşen Sok. No:56/B Elvankent/Etimesgut/ANKARA",
+    "note": "Banka Blok.Girişi,dubleksler kar.BİM yanı",
+    "phone": "03122616374",
+    "lat": 39.95637405928,
+    "lng": 32.61172413826,
+    "approx": false
+   },
+   {
+    "name": "ÇETİNKAYA ECZANESİ",
+    "district": "Etimesgut",
+    "address": "İstasyon Mah. Bağlıca Cd. No:4B-C Etimesgut / ANKARA",
+    "note": "Devlet Hastanesi 2 alt sok. As Pide Çaprazı",
+    "phone": "05071226077",
+    "lat": 39.946897282794,
+    "lng": 32.667422890663,
+    "approx": false
+   },
+   {
+    "name": "EZGİ ECZANESİ",
+    "district": "Etimesgut",
+    "address": "Bağlıca Mah. Bağlıca Bulvarı 1343. Sokak No:6 Bağlıca-Etimesgut/ ANKARA",
+    "note": "Çevreyolu girişi yeni yunus market yanı",
+    "phone": "03129998044",
+    "lat": 39.887583661541,
+    "lng": 32.616551693427,
+    "approx": false
+   },
+   {
+    "name": "ŞİFA ECZANESİ",
+    "district": "Gölbaşı",
+    "address": "Seğmenler Mah.Cemal Gürsel Cad. No.45/B Gölbaşı/ ANKARA",
+    "note": "Işıldak Döner Yani",
+    "phone": "03124854485",
+    "lat": 39.790726372346,
+    "lng": 32.810975387692,
+    "approx": false
+   },
+   {
+    "name": "SERENAY ECZANESİ",
+    "district": "Kızılcahamam",
+    "address": "Akçay Mah. Cengiztopel Cad. No:35/C Kızılcahamam/ ANKARA",
+    "note": "Stad Karşısı-Başgimpa yanı",
+    "phone": "03127366888",
+    "lat": 40.473941852389,
+    "lng": 32.649907059968,
+    "approx": false
+   },
+   {
+    "name": "SAĞLIK ECZANESİ",
+    "district": "Kalecik",
+    "address": "Halit Cevri Aslangil Mah. Çağlar Cad. No:20.Sok. No:12/B Kalecik/ ANKARA",
+    "note": "Kalecik Devlet Hastanesi Karşısı",
+    "phone": "03128571110",
+    "lat": 40.111110189041,
+    "lng": 33.409390577835,
+    "approx": false
+   },
+   {
+    "name": "HACETTEPE ECZANESİ",
+    "district": "Kazan",
+    "address": "Atatürk Mah.Gazi Mustafa Kemal Cad.No:14/8 Kahramankazan / ANKARA",
+    "note": "",
+    "phone": "03128141550",
+    "lat": 40.203982311184,
+    "lng": 32.679160786065,
+    "approx": false
+   },
+   {
+    "name": "BALIŞEYH ECZANESİ",
+    "district": "Kırıkkale",
+    "address": "Yeni Mah. 43.Sok. No:14/B Balışeyh/KIRIKKALE",
+    "note": "Balışeyh Toplum Sağlığı Merkezi Karşısı",
+    "phone": "03182333318",
+    "lat": 39.916098977986,
+    "lng": 33.715695217252,
+    "approx": false
+   },
+   {
+    "name": "KARAKEÇİLİ ECZANESİ",
+    "district": "Karakeçili",
+    "address": "Fatih Sultan Mehmet Mah.Hürriyet Cad.No:4/A Karakeçili/ KIRIKKALE",
+    "note": "",
+    "phone": "03184743643",
+    "lat": 39.993750206346,
+    "lng": 33.533243363199,
+    "approx": false
+   },
+   {
+    "name": "MURAT ECZANESİ",
+    "district": "Nallıhan",
+    "address": "Nasuhpaşa Mah. Mah. Bursa Cad. Olukbaşı Sok. No:1/A Nallıhan / ANKARA",
+    "note": "",
+    "phone": "03127854679",
+    "lat": 40.188774803662,
+    "lng": 31.351375579834,
+    "approx": false
+   },
+   {
+    "name": "ERDEM ECZANESİ",
+    "district": "Polatlı",
+    "address": "Fatih Mah. Atatürk Cad. No:162/A Polatlı/ ANKARA",
+    "note": "Polatlı Kaymakamlığı ilerisi",
+    "phone": "03126239797",
+    "lat": 39.575609827105,
+    "lng": 32.125853777325,
+    "approx": false
+   },
+   {
+    "name": "İNAN ECZANESİ",
+    "district": "Beypazarı",
+    "address": "Başağaç Mah.Eyüp Gündoğan Cad.A Blok No:7/8 Beypazarı/Ankara",
+    "note": "2Nolu Sağlık Ocağı karşısı",
+    "phone": "03127631321",
+    "lat": 40.169429488274,
+    "lng": 31.929016113281,
+    "approx": false
+   },
+   {
+    "name": "BETÜL ECZANESİ",
+    "district": "Elmadağ",
+    "address": "Kemalpaşa Mah. Cumhuriyet Cad. No:52/A Elmadağ",
+    "note": "",
+    "phone": "03128633902",
+    "lat": 39.918668904078,
+    "lng": 33.231246292526,
+    "approx": false
+   },
+   {
+    "name": "MÜFTÜOĞLU ECZANESİ",
+    "district": "Diğer",
+    "address": "LALAHAN _Lalahan Mah.Lalapaşa Cad.3/B Lalahan/ / ANKARA ((312865 18 85)",
+    "note": "“ÖZEL NÖBET BÖLGESİ LÜTFEN ECZANEYİ TELEFON İLE ARAYİNİZ.\"",
+    "phone": "05408651885",
+    "lat": 39.970676179525,
+    "lng": 33.114105784334,
+    "approx": false
+   },
+   {
+    "name": "TEMELLİ ECZANESİ",
+    "district": "Sincan",
+    "address": "İstiklal Mah. Hürriyet Cad. No: 28/B Temelli/Sincan/Ankara (Gece Saat 21:00'e Kadar Açıktır)",
+    "note": "ÖZEL NÖBET BÖLGESİ- LÜTFEN TELEFON EDİNİZ",
+    "phone": "03126451163",
+    "lat": 39.7277265,
+    "lng": 32.3560231,
+    "approx": false
+   },
+   {
+    "name": "KEREM ECZANESİ",
+    "district": "Şereflikoçhisar",
+    "address": "Sarıkaya Mah. Göçmenler Sok.No:2-3-4 Şereflikoçhisar/ ANKARA",
+    "note": "",
+    "phone": "03126864832",
+    "lat": 38.935725258573,
+    "lng": 33.547831177711,
+    "approx": false
+   },
+   {
+    "name": "ERDAL ECZANESİ",
+    "district": "Yahşihan",
+    "address": "Alaaddin Mah. Cumhuriyet Cad. 60.Sok.No:3/A Yahşihan/KIRIKKALE",
+    "note": "Yahşihan Belediye Binası 500 Metre ilerisi",
+    "phone": "03183573423",
+    "lat": 39.845300959048,
+    "lng": 33.452929258347,
+    "approx": false
+   },
+   {
+    "name": "BAŞKENT ECZANESİ",
+    "district": "Kırıkkale",
+    "address": "Yenidoğan Mah. Zafer Caddesi No:12/D Merkez/ KIRIKKALE",
+    "note": "Kuru Kahveciler Altı",
+    "phone": "03182251200",
+    "lat": 39.840897951364,
+    "lng": 33.505833148956,
+    "approx": false
+   },
+   {
+    "name": "ACARLAR ECZANESİ",
+    "district": "Kırıkkale",
+    "address": "Kaletepe Mah. 1023.Sok.No:10/B Merkez/ KIRIKKALE",
+    "note": "Kaletepe Sağlık Ocağı Karşısı-Türktelekom yanı",
+    "phone": "05346510071",
+    "lat": 39.854923575182,
+    "lng": 33.506906628299,
+    "approx": false
+   },
+   {
+    "name": "KIVANÇ ECZANESİ",
+    "district": "Akyurt",
+    "address": "Beyazıt Mah. Sevda Cad. No:4/B Akyurt/ ANKARA",
+    "note": "Benliler Market ve 1 Nolu ASM Karşısı",
+    "phone": "05523729072",
+    "lat": 40.130862788476,
+    "lng": 33.081028542765,
+    "approx": false
+   },
+   {
+    "name": "YILDIRIM ECZANESİ",
+    "district": "Keçiören",
+    "address": "Şehit Kubilay Mah. Estergon Caddesi No:20/A Ayvalı- Keçiören/ ANKARA",
+    "note": "İyisu-Kurt İni Mevkisi",
+    "phone": "05331912191",
+    "lat": 39.988845,
+    "lng": 32.8106859,
+    "approx": false
+   },
+   {
+    "name": "ILGIN ECZANESİ",
+    "district": "Haymana",
+    "address": "Seyran Mh.Küçük San. Sit. Yapı Koop. Çarşısı Dükkan No:1/A Haymana/ANKARA",
+    "note": "",
+    "phone": "03126581189",
+    "lat": 39.434825758205,
+    "lng": 32.497365474701,
+    "approx": false
+   },
+   {
+    "name": "ÜNLÜ AKAY ECZANESİ",
+    "district": "Çankaya",
+    "address": "Kavaklıdere Mah. Tunus Cad.No:10/E Çankaya/ANKARA",
+    "note": "Holiday Inn Hotel Karşısı",
+    "phone": "03124258555",
+    "lat": 39.91237377683,
+    "lng": 32.855227508626,
+    "approx": false
+   },
+   {
+    "name": "GÜDÜL ECZANESİ",
+    "district": "Güdül",
+    "address": "Yukarı Mah. Gençlik Cad. No:8/A Güdül/ANKARA",
+    "note": "ÖZEL NÖBET BÖLGESİDİR.GECE 22.00YE KADAR AÇIKTIR. LÜTFEN TELEFON EDİNİZ!",
+    "phone": "03127281533",
+    "lat": 40.210246709895,
+    "lng": 32.244513162566,
+    "approx": false
+   },
+   {
+    "name": "CENNET ECZANESİ",
+    "district": "Delice",
+    "address": "Cumhuriyet Mah.Ankara Cad. No:34/A Delice KIRIKKALE",
+    "note": "",
+    "phone": "03186185433",
+    "lat": 39.943547507072,
+    "lng": 34.032409787178,
+    "approx": false
+   },
+   {
+    "name": "SAĞLAM ECZANESİ",
+    "district": "Keskin",
+    "address": "Yenice Mah. Şehit Gökhun Mete Altunbaş Cad. No:9A Keskin/KIRIKKALE",
+    "note": "Eski Keskin Asm Çaprazı",
+    "phone": "03185154671",
+    "lat": 39.6733337,
+    "lng": 33.6164435,
+    "approx": false
+   },
+   {
+    "name": "ÖZNUR ECZANESİ",
+    "district": "Çubuk",
+    "address": "Yıldırım Beyazıt Mah. Berat Cad. No:14/C Çubuk / ANKARA",
+    "note": "",
+    "phone": "03128378676",
+    "lat": 40.237662696484,
+    "lng": 33.035148382187,
     "approx": false
    }
   ]
