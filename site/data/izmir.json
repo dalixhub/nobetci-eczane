@@ -3,7 +3,7 @@
  "source": "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler-ve-eczane-listesi",
  "source_name": "İzmir Büyükşehir Belediyesi Açık Veri",
  "nobet_degisim": "",
- "updated_at": "2026-12-10T12:27:50+03:00",
+ "updated_at": "2026-12-11T06:19:41+03:00",
  "days": {
   "2026-12-09": [
    {
@@ -1289,13 +1289,13 @@
     "approx": false
    },
    {
-    "name": "SELİN MERDİN ECZANESİ",
+    "name": "YAZICIOĞLU ECZANESİ",
     "district": "Karşıyaka",
-    "address": "NERGİZ MAH. BERRİN TAŞAN SOK. NO:79/A",
+    "address": "DEMİRKÖPRÜ MAH. 6178 SOK. NO:3/B",
     "note": "",
-    "phone": "02323233435",
-    "lat": 38.46083,
-    "lng": 27.106736,
+    "phone": "02323360088",
+    "lat": 38.469911,
+    "lng": 27.099185,
     "approx": false
    },
    {
