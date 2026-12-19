@@ -3,230 +3,8 @@
  "source": "https://www.gaziantepeo.org.tr/nobetci-eczaneler",
  "source_name": "Gaziantep Eczacı Odası",
  "nobet_degisim": "",
- "updated_at": "2026-12-19T02:36:19+03:00",
+ "updated_at": "2026-12-20T01:57:34+03:00",
  "days": {
-  "2026-12-18": [
-   {
-    "name": "DEMET ECZANESI",
-    "district": "Şahinbey",
-    "address": "Eski Garajlar Büyük Veliç Oteli Yukarısı(Sağlık Ocağı Karş.)",
-    "note": "",
-    "phone": "03422517412",
-    "lat": 37.052818,
-    "lng": 37.372311,
-    "approx": false
-   },
-   {
-    "name": "BAŞAK ECZANESİ",
-    "district": "Şahinbey",
-    "address": "ÇAGDAS MAH. 20 NOLU CAD. NO:36/A 60.YIL SAĞLIK OCAĞI KARŞISI",
-    "note": "",
-    "phone": "03423361941",
-    "lat": 37.040845,
-    "lng": 37.339869,
-    "approx": false
-   },
-   {
-    "name": "PERILIKAYA ELDEMIR ECZANESI",
-    "district": "Şahinbey",
-    "address": "Bozoklar Mah. (Perilikaya Sağlık Ocağı Karşısı)",
-    "note": "",
-    "phone": "03422253351",
-    "lat": 37.049938,
-    "lng": 37.411171,
-    "approx": false
-   },
-   {
-    "name": "KEVSER ECZANESI",
-    "district": "Şahinbey",
-    "address": "Binevler Mh. 14 Cd. N:29/A(Binevler Sağlık Ocağı Karşısı)",
-    "note": "",
-    "phone": "03423363331",
-    "lat": 37.057568,
-    "lng": 37.333866,
-    "approx": false
-   },
-   {
-    "name": "RUKİYEM ECZANESİ",
-    "district": "Şahinbey",
-    "address": "IBNI- Sina mahallesi 190011 nolu cadde no 5AE (şehir hastanesi poliklinikler karşısı)",
-    "note": "",
-    "phone": "05307001498",
-    "lat": 37.0595,
-    "lng": 37.3825,
-    "approx": true
-   },
-   {
-    "name": "ÇAY ECZANESİ",
-    "district": "Şahinbey",
-    "address": "ŞAHİNTEPE MAH. 133380 NOLU SOKAK ŞİRECİ PLAZA NO:2B/A (OSKA-MEDİANTEP TIP MERKEZİ KARŞISI)",
-    "note": "",
-    "phone": "03429099306",
-    "lat": 37.022447,
-    "lng": 37.338689,
-    "approx": false
-   },
-   {
-    "name": "AYYILDIZ ECZANESİ",
-    "district": "Şahinbey",
-    "address": "DENİZ MAHALLESİ 83039 NOLU SOKAK NO:36/A( YENİ İŞKUR ÇAPRAZI, DENİZ SEMT PAZARI CİVARI M.Ali Özkara Asm karşısı) / ŞAHİNBEY''",
-    "note": "",
-    "phone": "05542253849",
-    "lat": 37.041648,
-    "lng": 37.330097,
-    "approx": false
-   },
-   {
-    "name": "ESRA ALICI ECZANESİ",
-    "district": "Şahinbey",
-    "address": "Şahintepe Mahallesi 133335 Nolu Sokak No:12B (Şahintepe teleferik parkı sonu, Sevinç göymen ortaokulu yanı, sefaköy konutları üst tarafı)",
-    "note": "",
-    "phone": "05068822727",
-    "lat": 37.01546,
-    "lng": 37.32378,
-    "approx": false
-   },
-   {
-    "name": "ÖZBAY ECZANESİ",
-    "district": "Şehitkamil",
-    "address": "Mücahitler Mahallesi Kudüs Caddesi No:32/F (Çetinkaya arkası Teymur Otel karşısı)",
-    "note": "",
-    "phone": "05334069925",
-    "lat": 37.08,
-    "lng": 37.36,
-    "approx": true
-   },
-   {
-    "name": "BARKIN ECZANESİ",
-    "district": "Şehitkamil",
-    "address": "Değirmiçem Mahallesi Ökkeş Bahri Caddesi No: 30/B (Topkapı Sarayı Lokantası Arkası)",
-    "note": "",
-    "phone": "03423223022",
-    "lat": 37.072536,
-    "lng": 37.363491,
-    "approx": false
-   },
-   {
-    "name": "TUĞÇE KAZAZ ECZANESİ",
-    "district": "Şehitkamil",
-    "address": "Emek mahallesi, Cemil Alevli Caddesi no:22D (Nüket Alevli Ersoy sağlık ocağı karşısı)",
-    "note": "",
-    "phone": "05522081424",
-    "lat": 37.069252,
-    "lng": 37.414597,
-    "approx": false
-   },
-   {
-    "name": "ŞÜKRAN ECZANESİ",
-    "district": "Şehitkamil",
-    "address": "Allaben Mahallesi Kemal Köker Caddesi No:39/A(Hatem Hastanesi yanı)",
-    "note": "",
-    "phone": "03423432646",
-    "lat": 37.063438,
-    "lng": 37.36858,
-    "approx": false
-   },
-   {
-    "name": "YAŞAMALI ECZANESİ",
-    "district": "Şehitkamil",
-    "address": "Çıksorut Yeni Mh. 43 sokak No: 3/A (Çıksorut Güven Karakolu yanı, Fatih cami civarı, Çıksorut sağlık ocağı karşısı )",
-    "note": "",
-    "phone": "05069304027",
-    "lat": 37.066928,
-    "lng": 37.401557,
-    "approx": false
-   },
-   {
-    "name": "YENİ YÜCEL Eczanesi",
-    "district": "Şehitkamil",
-    "address": "ŞEHİTKAMİL DEVLET HASTANESİ KARŞISI. Pirsultan mah. Çetin Emeç caddesi no:70/B",
-    "note": "",
-    "phone": "03423255600",
-    "lat": 37.088535,
-    "lng": 37.364265,
-    "approx": false
-   },
-   {
-    "name": "SAYGILI ECZANESİ",
-    "district": "Şehitkamil",
-    "address": "Onat Kutlar Mahallesi 55020 Nolu Cadde No:67/A(Basra Kanal Yolu)",
-    "note": "",
-    "phone": "03422309193",
-    "lat": 37.096516,
-    "lng": 37.387127,
-    "approx": false
-   },
-   {
-    "name": "ÖZLÜ ECZANESİ(NİZİP)",
-    "district": "Nizip",
-    "address": "FATIH SULTAN MAHALLESI HASTANE CAD. NO: 19/A",
-    "note": "",
-    "phone": "03425172407",
-    "lat": 37.009184,
-    "lng": 37.800486,
-    "approx": false
-   },
-   {
-    "name": "SÜNDÜZ ECZANESİ(OĞUZELİ)",
-    "district": "Oğuzeli",
-    "address": "OĞUZLAR MAHALLESİ ALÇİÇEK SOKAK NO:4/4A ( Hastane Poliklinik Giriş Kapısının Yanı )-OĞUZELİ",
-    "note": "",
-    "phone": "05445546318",
-    "lat": 36.965,
-    "lng": 37.511,
-    "approx": true
-   },
-   {
-    "name": "KÜNDEŞ ECZANESİ",
-    "district": "Yavuzeli",
-    "address": "Sultan Selim Mah. Araban Caddesi No:56/2D",
-    "note": "",
-    "phone": "05434606056",
-    "lat": 37.3186,
-    "lng": 37.5658,
-    "approx": true
-   },
-   {
-    "name": "ESRANUR ECZANESİ (İSLAHİYE)",
-    "district": "İslahiye",
-    "address": "Beyler Mah. 179 Nolu Sokak No:4/A ( İslahiye tapu müdürlüğü karşısı )",
-    "note": "",
-    "phone": "05333128638",
-    "lat": 37.0256,
-    "lng": 36.6311,
-    "approx": true
-   },
-   {
-    "name": "YILDIZ ECZANESİ (ARABAN)",
-    "district": "Araban",
-    "address": "Mehmet Gökçek Mahallesi Besni Caddesi No:3/C",
-    "note": "",
-    "phone": "05555166162",
-    "lat": 37.4253,
-    "lng": 37.6886,
-    "approx": true
-   },
-   {
-    "name": "YILDIRIM ECZANESİ (NURDAĞI)",
-    "district": "Nurdağı",
-    "address": "Bahçelievler Mahallesi Halide Edip Adıvar Caddesi No:51/Z01 Nurdağı/GAZİANTEP",
-    "note": "",
-    "phone": "05461532777",
-    "lat": 37.1772,
-    "lng": 36.7378,
-    "approx": true
-   },
-   {
-    "name": "PAZAR ECZANESİ(KİLİS)",
-    "district": "Kilis Merkez",
-    "address": "CANPOLAT PASA MAHALLESI SABAH PAZARI CADDESI NO:2 KİLİS",
-    "note": "",
-    "phone": "03488133460",
-    "lat": 36.71527,
-    "lng": 37.11438,
-    "approx": false
-   }
-  ],
   "2026-12-19": [
    {
     "name": "BAHAR ECZANESI",
@@ -456,6 +234,238 @@
     "phone": "03488136333",
     "lat": 36.70875,
     "lng": 37.13547,
+    "approx": false
+   }
+  ],
+  "2026-12-20": [
+   {
+    "name": "NEHİR ECZANESİ",
+    "district": "Şahinbey",
+    "address": "Ünaldı Mah. Hasip Düri Cad. No:56(Ulucanlar Camii Karşısı)",
+    "note": "",
+    "phone": "03422250090",
+    "lat": 37.054909,
+    "lng": 37.398628,
+    "approx": false
+   },
+   {
+    "name": "DEVECI ECZANESI",
+    "district": "Şahinbey",
+    "address": "Cumhuriyet Sağlık Ocağı Karşısı(19 Mayıs Lise Civ.-Hoşgör I.Ö.O Yanı) 19 Mayıs Lisa Civ-Hoşgör I.Ö.O. Yanı",
+    "note": "",
+    "phone": "03422515178",
+    "lat": 37.052879,
+    "lng": 37.362473,
+    "approx": false
+   },
+   {
+    "name": "GÜLİSTAN ECZANESI",
+    "district": "Şahinbey",
+    "address": "Kıbrıs mahallesi Özdemir bey cad akasya konutları 1. Etap no: 26BB (Düztepe Yaşam Hastanesi çapraz karşısı)",
+    "note": "",
+    "phone": "03422517799",
+    "lat": 37.046254,
+    "lng": 37.380874,
+    "approx": false
+   },
+   {
+    "name": "BOZOĞLAN ECZANESİ",
+    "district": "Şahinbey",
+    "address": "Binevler Mahallesi Üniversite Bulvarı No:162/D (Akademi Hastanesi yanı)",
+    "note": "",
+    "phone": "03423365655",
+    "lat": 37.0595,
+    "lng": 37.3825,
+    "approx": true
+   },
+   {
+    "name": "UMUT ECZANESI",
+    "district": "Şahinbey",
+    "address": "Boyacı Mah. Hamdi Kutlar Cd.Demirligane Sok.No:5/A (Deva Hastanesi Civarı)",
+    "note": "",
+    "phone": "03422320854",
+    "lat": 37.062641,
+    "lng": 37.391376,
+    "approx": false
+   },
+   {
+    "name": "ÜNAL ECZANESİ",
+    "district": "Şahinbey",
+    "address": "İbni Sina Mahallesi 400 Nolu Cadde No:81CC (Gaziantep Şehir Hastanesi Acil Kapısı Karşısı)",
+    "note": "",
+    "phone": "05337602744",
+    "lat": 37.015731,
+    "lng": 37.384404,
+    "approx": false
+   },
+   {
+    "name": "GÜNEYKENT ECZANESİ",
+    "district": "Şahinbey",
+    "address": "Güneykent Mahallesi 102208 Nolu Cadde No:9A/B-C (DefaLife hastanesi arkası Acil'in 50 mt yukarısı ışıkların sol köşesi)",
+    "note": "",
+    "phone": "03423606016",
+    "lat": 37.02877,
+    "lng": 37.31691,
+    "approx": false
+   },
+   {
+    "name": "E.KAFADAR ECZANESI",
+    "district": "Şahinbey",
+    "address": "23 Nisan Mahallesi Üniversite Bul.305/A(Gaziantep Üniversitesi Diş Hekimliği Fakültesi Karşısı)",
+    "note": "",
+    "phone": "03423608050",
+    "lat": 37.042282,
+    "lng": 37.32354,
+    "approx": false
+   },
+   {
+    "name": "Fatoş Bilgin Eczanesi",
+    "district": "Şahinbey",
+    "address": "Şahintepe Mahallesi 133386 nolu cadde No: 12 A/F Şahinbey /Gaziantep Sağlıkçılar sağlık ocağı karşısı Birlik avm ya",
+    "note": "",
+    "phone": "03425032257",
+    "lat": 37.014538,
+    "lng": 37.333744,
+    "approx": false
+   },
+   {
+    "name": "ALPAY ECZANESİ",
+    "district": "Şehitkamil",
+    "address": "Mücahitler Mahallesi, Kudüs Caddesi No:37/D Şehitkamil/Gaziantep (Eski Primer Hastanesi'nin yanı) (Medical Park Hastanesi’nin çarprazı)",
+    "note": "",
+    "phone": "0",
+    "lat": 37.08,
+    "lng": 37.36,
+    "approx": true
+   },
+   {
+    "name": "GÜNEY ECZANESİ",
+    "district": "Şehitkamil",
+    "address": "İncilipınar Mahallesi 36020 Nolu sokak No:1/C (Sani Konukoğlu Hastanesi Acil Yanı )",
+    "note": "",
+    "phone": "03423237171",
+    "lat": 37.089255,
+    "lng": 37.339944,
+    "approx": false
+   },
+   {
+    "name": "TANRIAŞIKI ECZANESİ",
+    "district": "Şehitkamil",
+    "address": "Güvenevler mh. 29011 nolu sk(Uzayçatılı Market Oli,Sosyete Pazarı civ.,Güvenevler sağlık ocağı karşısı)",
+    "note": "",
+    "phone": "05441227947",
+    "lat": 37.08,
+    "lng": 37.36,
+    "approx": true
+   },
+   {
+    "name": "AYŞEGÜL ECZANESİ",
+    "district": "Şehitkamil",
+    "address": "Emek Mahallesi Sühayla Tahaoğlu Sokak No:25/A ( Emek Hastanesi Karşısı)",
+    "note": "",
+    "phone": "03423218121",
+    "lat": 37.073825,
+    "lng": 37.350372,
+    "approx": false
+   },
+   {
+    "name": "ZELAL ECZANESI",
+    "district": "Şehitkamil",
+    "address": "PIRSULTAN MAH. 59088 Nolu Sok. NO:4/C.(Şehitkamil Dev.Hst.Kar.)",
+    "note": "",
+    "phone": "03423248601",
+    "lat": 37.089752,
+    "lng": 37.364624,
+    "approx": false
+   },
+   {
+    "name": "ŞEBNEM ECZANESİ",
+    "district": "Şehitkamil",
+    "address": "Karacaahmet Mahallesi 38008 Nolu Sokak No:2/A ( şehitkamil nikah salonu çarpraz karşısı)",
+    "note": "",
+    "phone": "05308191097",
+    "lat": 37.097279,
+    "lng": 37.39159,
+    "approx": false
+   },
+   {
+    "name": "TARÇIN ECZANESİ (NİZİP)",
+    "district": "Nizip",
+    "address": "İstiklal Mah.Kışla Sk.No.78/C (1 Nolu Sağlık Ocağı karşısı)",
+    "note": "",
+    "phone": "0",
+    "lat": 37.0097,
+    "lng": 37.7947,
+    "approx": true
+   },
+   {
+    "name": "HİLAL ECZANESİ( OĞUZELİ)",
+    "district": "Oğuzeli",
+    "address": "Subaşı Mah.Alparslan Türkeş Bulv.No:2/16 Eski Karakol Karşısı Oğuzeli",
+    "note": "",
+    "phone": "05314219590",
+    "lat": 36.965409,
+    "lng": 37.508171,
+    "approx": false
+   },
+   {
+    "name": "ÖZNUR ECZANESİ(YAVUZELİ)",
+    "district": "Yavuzeli",
+    "address": "Sultan Selim Mahallesi Hacı Sait Korkmaz Caddesi No:1/B/28",
+    "note": "",
+    "phone": "03426412147",
+    "lat": 37.3186,
+    "lng": 37.5658,
+    "approx": true
+   },
+   {
+    "name": "TUĞÇE ECZANESİ (İSLAHİYE)",
+    "district": "İslahiye",
+    "address": "Erenler Mahallesi Gaziantep Bulvarı No:137/A (İslahiye Devlet Hastanesi Yanı )",
+    "note": "",
+    "phone": "05368638027",
+    "lat": 37.0256,
+    "lng": 36.6311,
+    "approx": true
+   },
+   {
+    "name": "MEHMET DOĞRU ECZANESİ",
+    "district": "Araban",
+    "address": "Dumlupınar Mahallesi Gaziantep Caddesi No:25/B",
+    "note": "",
+    "phone": "03426113178",
+    "lat": 36.71672,
+    "lng": 37.11444,
+    "approx": false
+   },
+   {
+    "name": "YİĞİT ECZANESİ(NURDAĞI)",
+    "district": "Nurdağı",
+    "address": "BAHÇELİEVLER MAHALLESİ HİLMİ KUTLUBAY CADDESİ NO:51/39",
+    "note": "",
+    "phone": "03426713000",
+    "lat": 37.1772,
+    "lng": 36.7378,
+    "approx": true
+   },
+   {
+    "name": "GÜVEN ECZANESİ( KİLİS)",
+    "district": "Kilis Merkez",
+    "address": "CUMHURİYET CAD. NO:20 (KİLİS KADI CAMİİ YANİ)",
+    "note": "",
+    "phone": "03488132773",
+    "lat": 36.7184,
+    "lng": 37.1212,
+    "approx": true
+   },
+   {
+    "name": "TUTOGLU ECZANESİ(KİLİS)",
+    "district": "Kilis Merkez",
+    "address": "KARAALI MAHALLESI TÜRBEDAR SOKAK NO 6/A (AKCURUN CİVARI)",
+    "note": "",
+    "phone": "03488132081",
+    "lat": 36.71883,
+    "lng": 37.11716,
     "approx": false
    }
   ]
