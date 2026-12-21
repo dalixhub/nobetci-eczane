@@ -3,7 +3,7 @@
  "source": "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler-ve-eczane-listesi",
  "source_name": "İzmir Büyükşehir Belediyesi Açık Veri",
  "nobet_degisim": "",
- "updated_at": "2026-12-21T08:20:46+03:00",
+ "updated_at": "2026-12-21T17:56:50+03:00",
  "days": {
   "2026-12-20": [
    {
@@ -1009,13 +1009,13 @@
     "approx": false
    },
    {
-    "name": "YASEMIN ECZANESİ",
+    "name": "YENİ GÜVEN ECZANESİ",
     "district": "Yeşilyurt",
-    "address": "MIZRAKLI CAD.NO:36/A YESILYURT KARABAGLAR-IZMIR",
+    "address": "ZAIMAGA CAD. NO:3/B",
     "note": "24:00DEN SONRA- BASIN SİTESİ",
-    "phone": "02322315906",
-    "lat": 38.396904,
-    "lng": 27.110435,
+    "phone": "02322567022",
+    "lat": 38.397733,
+    "lng": 27.113207,
     "approx": false
    },
    {
@@ -1286,6 +1286,16 @@
     "phone": "02323676797",
     "lat": 38.46276,
     "lng": 27.110481,
+    "approx": false
+   },
+   {
+    "name": "RIDVAN  ECZANESİ",
+    "district": "Karşıyaka",
+    "address": "YALI MAH. 6418 SOK. NO:58",
+    "note": "",
+    "phone": "02323373335",
+    "lat": 38.468504,
+    "lng": 27.092002,
     "approx": false
    },
    {
