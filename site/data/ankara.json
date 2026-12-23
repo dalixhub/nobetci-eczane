@@ -3,7 +3,7 @@
  "source": "https://www.aeo.org.tr/nobetci-eczaneler",
  "source_name": "Ankara Eczacı Odası",
  "nobet_degisim": "",
- "updated_at": "2026-12-23T10:07:51+03:00",
+ "updated_at": "2026-12-23T18:42:52+03:00",
  "days": {
   "2026-12-22": [
    {
@@ -554,6 +554,16 @@
     "phone": "03123771878",
     "lat": 39.965905027098,
     "lng": 32.981171607971,
+    "approx": false
+   },
+   {
+    "name": "ŞENBABA ECZANESİ",
+    "district": "Bala",
+    "address": "Kartaltepe Mah. Alparslan Türkeş Bulvarı No:22/A Bala/ ANKARA",
+    "note": "",
+    "phone": "03128761555",
+    "lat": 39.551987767008,
+    "lng": 33.12433719635,
     "approx": false
    }
   ],
@@ -1106,6 +1116,16 @@
     "phone": "03123474287",
     "lat": 39.951439472947,
     "lng": 32.875664234161,
+    "approx": false
+   },
+   {
+    "name": "YENİ BALA ECZANESİ",
+    "district": "Bala",
+    "address": "Kartaltepe Mah. Alparslan Türkeş Bulvarı No:4 Bala/ ANKARA",
+    "note": "",
+    "phone": "03128761376",
+    "lat": 39.552947363191,
+    "lng": 33.123903349042,
     "approx": false
    }
   ]
