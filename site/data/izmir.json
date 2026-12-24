@@ -3,7 +3,7 @@
  "source": "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler-ve-eczane-listesi",
  "source_name": "İzmir Büyükşehir Belediyesi Açık Veri",
  "nobet_degisim": "",
- "updated_at": "2026-12-24T13:07:50+03:00",
+ "updated_at": "2026-12-24T20:40:27+03:00",
  "days": {
   "2026-12-23": [
    {
@@ -809,6 +809,16 @@
     "approx": false
    },
    {
+    "name": "KALENDER ECZANESİ",
+    "district": "Bozyaka",
+    "address": "BOZYAKA MAH. ESKİİZMİR CAD. NO:227",
+    "note": "",
+    "phone": "02322625932",
+    "lat": 38.390472,
+    "lng": 27.123196,
+    "approx": false
+   },
+   {
     "name": "ÖZMEN ECZANESİ",
     "district": "Buca",
     "address": "ÖZMEN CAD. NO:143/A",
@@ -1129,6 +1139,16 @@
     "approx": false
    },
    {
+    "name": "SAADET ECZANESİ",
+    "district": "Karaburun",
+    "address": "İSKELE MH. KEPEZ CD. NO:19/A",
+    "note": "19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
+    "phone": "02327313397",
+    "lat": 38.634972,
+    "lng": 26.522727,
+    "approx": false
+   },
+   {
     "name": "ARAS ECZANESİ",
     "district": "Mordoğan",
     "address": "MORDOĞAN MAH. NAMIK KEMAL CAD. NO:51/A",
@@ -1176,16 +1196,6 @@
     "phone": "02328323532",
     "lat": 38.605717,
     "lng": 27.075566,
-    "approx": false
-   },
-   {
-    "name": "TUTKUN ECZANESİ",
-    "district": "Ödemiş",
-    "address": "ZAFER MH. ORTAÇ SK. NO:17/A",
-    "note": "",
-    "phone": "02325442222",
-    "lat": 38.231865,
-    "lng": 27.987997,
     "approx": false
    },
    {

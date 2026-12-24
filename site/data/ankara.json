@@ -3,7 +3,7 @@
  "source": "https://www.aeo.org.tr/nobetci-eczaneler",
  "source_name": "Ankara Eczacı Odası",
  "nobet_degisim": "",
- "updated_at": "2026-12-24T13:07:49+03:00",
+ "updated_at": "2026-12-24T20:40:26+03:00",
  "days": {
   "2026-12-23": [
    {
@@ -699,6 +699,16 @@
     "approx": false
    },
    {
+    "name": "BÜŞRA ECZANESİ",
+    "district": "Yenimahalle",
+    "address": "Serhat Mah. Süleyman Şah. Cad.No:12/A / Yenimahalle/ ANKARA",
+    "note": "Amatem Hastanesi 100 Mt Aşağısı",
+    "phone": "03129699310",
+    "lat": 39.98626798079,
+    "lng": 32.761570622097,
+    "approx": false
+   },
+   {
     "name": "GÖNÜL ECZANESİ",
     "district": "Yenimahalle",
     "address": "Yeni Batı Mah. 2369. Sok. Batıkent İş Merkezi(Uygar İş Merkezi) No:8/5 Yenimahalle",
@@ -1089,13 +1099,13 @@
     "approx": false
    },
    {
-    "name": "MELEK CEBECİ ECZANESİ",
-    "district": "Keçiören",
-    "address": "Ayvalı Mah. Gazze Cad. No:21/234-A Keçiören/ANKARA",
-    "note": "Antares Konutları-Migros Jet Yanı",
-    "phone": "03123580606",
-    "lat": 39.97232370177,
-    "lng": 32.819113947517,
+    "name": "DENİZCİLER ECZANESİ",
+    "district": "Altındağ",
+    "address": "Hacıbayram Mah. Talatpaşa Bulvarı No:9/E Altındağ/ANKARA",
+    "note": "Eski Numune Hastanesi Karşısı",
+    "phone": "03123125954",
+    "lat": 39.933704921334,
+    "lng": 32.857489585876,
     "approx": false
    }
   ]
