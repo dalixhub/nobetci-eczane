@@ -3,7 +3,7 @@
  "source": "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler-ve-eczane-listesi",
  "source_name": "İzmir Büyükşehir Belediyesi Açık Veri",
  "nobet_degisim": "",
- "updated_at": "2026-12-25T13:16:44+03:00",
+ "updated_at": "2026-12-25T20:39:32+03:00",
  "days": {
   "2026-12-24": [
    {
@@ -759,7 +759,7 @@
     "approx": false
    },
    {
-    "name": "ECEM  ECZANESİ",
+    "name": "ECEM ECZANESİ",
     "district": "Basın Sitesi",
     "address": "BASINSİTESİ MAH. GAZETECİ HASAN TAHSİN CAD. NO:186/A",
     "note": "",
@@ -779,7 +779,7 @@
     "approx": false
    },
    {
-    "name": "ÜMİT  ECZANESİ",
+    "name": "ÜMİT ECZANESİ",
     "district": "Bornova",
     "address": "ERZENE MAH. 75 SOK. NO:16/A",
     "note": "",
@@ -849,7 +849,7 @@
     "approx": false
    },
    {
-    "name": "NAZ  ECZANESİ",
+    "name": "NAZ ECZANESİ",
     "district": "Çiğli",
     "address": "ATAŞEHİR MH. 8019/23 SK. NO:1/A",
     "note": "",
@@ -869,7 +869,7 @@
     "approx": false
    },
    {
-    "name": "REİSDERE  ECZANESİ",
+    "name": "REİSDERE ECZANESİ",
     "district": "Çeşme",
     "address": "ÇEŞME REİSDERE MAHALLESİ 6001 SOKAK NO:44",
     "note": "",
@@ -1029,7 +1029,7 @@
     "approx": false
    },
    {
-    "name": "ÖZGÜR  ECZANESİ",
+    "name": "ÖZGÜR ECZANESİ",
     "district": "Sarnıç",
     "address": "ATATÜRK MH. 1045/1 SK. NO:5/1A",
     "note": "24:00DEN SONRA- GAZİEMİR",
@@ -1319,7 +1319,7 @@
     "approx": false
    },
    {
-    "name": "EGE ELİT  ECZANESİ",
+    "name": "EGE ELİT ECZANESİ",
     "district": "Hatay",
     "address": "GÖZTEPE MH. İNÖNÜ CD. NO:406/C HATAY",
     "note": "",
