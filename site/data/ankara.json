@@ -3,7 +3,7 @@
  "source": "https://www.aeo.org.tr/nobetci-eczaneler",
  "source_name": "Ankara Eczacı Odası",
  "nobet_degisim": "",
- "updated_at": "2026-12-28T09:03:25+03:00",
+ "updated_at": "2026-12-28T19:25:35+03:00",
  "days": {
   "2026-12-27": [
    {
@@ -130,10 +130,10 @@
     "name": "ÖVGÜ ECZANESİ",
     "district": "Çankaya",
     "address": "Şehit Cevdet Özdemir Mah. 1346.Sok.No:2/A Çankaya/ANKARA",
-    "note": "Sokullu Çarşamba Pazarı kar.",
+    "note": "Sokullu Çarşamba Pazarı Kar.",
     "phone": "03124793525",
-    "lat": 39.88179097859,
-    "lng": 32.831311225891,
+    "lat": 39.8833017,
+    "lng": 32.8319429,
     "approx": false
    },
    {
@@ -392,8 +392,8 @@
     "address": "Kurtuluş Mah.İnönü Cad.No:1/C Karakeçili/ KIRIKKALE",
     "note": "",
     "phone": "03184743033",
-    "lat": 39.598744363923,
-    "lng": 33.379865884781,
+    "lat": 39.593373,
+    "lng": 33.378348,
     "approx": false
    },
    {
@@ -604,6 +604,16 @@
     "phone": "03124677991",
     "lat": 39.902215861796,
     "lng": 32.846164152115,
+    "approx": false
+   },
+   {
+    "name": "GÖKÇE ECZANESİ",
+    "district": "Ayaş",
+    "address": "Camiatik Mah. Hekim Şaban Şifai Cad. No:3 Ayaş / ANKARA",
+    "note": "",
+    "phone": "03127121159",
+    "lat": 40.012890779526,
+    "lng": 32.331390380859,
     "approx": false
    }
   ],
@@ -954,8 +964,8 @@
     "address": "Fatih Sultan Mehmet Mah.Hürriyet Cad.No:4/A Karakeçili/ KIRIKKALE",
     "note": "",
     "phone": "03184743643",
-    "lat": 39.993750206346,
-    "lng": 33.533243363199,
+    "lat": 39.5930668,
+    "lng": 33.3785601,
     "approx": false
    },
    {
@@ -1181,11 +1191,31 @@
    {
     "name": "FÜSUN BORA ECZANESİ",
     "district": "Mamak",
-    "address": "Akşemsettin Mah.Sultan Fatih Bulvarı No:1024.Cadde No:50/5A İç Kapı No:99-100 Mamak/ANKARA",
-    "note": "Yükselen Koleji Zirvekente Giden Yol Üzeri",
+    "address": "Akşemsettin Mah.Sultan Fatih Caddesi 50/5A Mamak/ANKARA",
+    "note": "Vadi Manzara Premium Sitesi",
     "phone": "05337787406",
     "lat": 39.880736892295,
     "lng": 32.941559032515,
+    "approx": false
+   },
+   {
+    "name": "ÇALIŞKAN ECZANESİ",
+    "district": "Ayaş",
+    "address": "Camiatik Mah. Banka Sok. No:7/B Ayaş/ ANKARA",
+    "note": "",
+    "phone": "03127121829",
+    "lat": 40.018675452628,
+    "lng": 32.331047058105,
+    "approx": false
+   },
+   {
+    "name": "YILMAZ ECZANESİ",
+    "district": "Elmadağ",
+    "address": "Menderes Bulvarı Sağlık 1. Sok. No:2 Hasanoğlan /Elmadağ/ ANKARA (2.Tel:3128661233)",
+    "note": "ÖZEL NÖBET BÖLGESİ LÜTFEN TELEFON EDİNİZ!",
+    "phone": "03128663771",
+    "lat": 39.998689957679,
+    "lng": 33.180084228516,
     "approx": false
    }
   ]
