@@ -3,7 +3,7 @@
  "source": "https://www.gaziantepeo.org.tr/nobetci-eczaneler",
  "source_name": "Gaziantep Eczacı Odası",
  "nobet_degisim": "",
- "updated_at": "2026-12-29T11:11:57+03:00",
+ "updated_at": "2026-12-29T20:09:13+03:00",
  "days": {
   "2026-12-28": [
    {
@@ -271,12 +271,12 @@
    {
     "name": "Hatice Demir Eczanesi",
     "district": "Şahinbey",
-    "address": "İbni Sina Mahallesi 190011 Nolu Cadde No: 5BB",
+    "address": "İbni Sina Mahallesi 190011 Nolu Cadde No: 5BB ( Şehir hastanesi poliklinik karşısı)",
     "note": "",
     "phone": "05454861889",
-    "lat": 37.0595,
-    "lng": 37.3825,
-    "approx": true
+    "lat": 37.018398,
+    "lng": 37.386517,
+    "approx": false
    },
    {
     "name": "KARATAS NUR ECZANESI",
